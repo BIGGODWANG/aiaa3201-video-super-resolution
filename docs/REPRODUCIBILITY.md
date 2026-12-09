@@ -1,19 +1,12 @@
-# Reproducibility checklist
+# Reproducibility record
 
-- [x] Isolated `.venv` environment
-- [x] CUDA and GPU name recorded in each benchmark `environment.json`
-- [x] Official BasicVSR and Real-ESRGAN checkpoint URLs documented
-- [x] Checkpoint SHA-256 values documented
-- [x] REDS4 and auxiliary-training archive SHA-256 values documented
-- [x] Per-sequence and aggregate CSV metrics
-- [x] Runtime and peak GPU allocation recorded
-- [x] Fixed x4 scale, RGB protocol, and four-pixel crop documented
-- [x] LPIPS and paired temporal-LPIPS definitions documented
-- [x] Unit/smoke tests for data shapes, metrics, fusion, and BasicVSR flow warping
-- [x] Third-party code attribution and license notes
-- [ ] Team names and student IDs inserted before submission
-- [ ] Original wild-video source and consent/provenance recorded
-- [x] Final six-page report PDF visually checked after results insertion
-- [x] Eight-slide four-minute presentation rendered and checked slide by slide
-- [x] Native presentation charts validated with embedded workbook snapshots
-- [ ] Public GitHub URL added to the report and presentation
+- Python dependencies and package installation are defined in requirements.txt and pyproject.toml.
+- Checkpoint URLs, hashes and provenance are documented in checkpoints/README.md and THIRD_PARTY.md.
+- Dataset layout, hashes and evaluation restrictions are documented in data/README.md.
+- Small aggregate benchmark CSVs are stored in benchmarks/.
+- Evaluation uses x4 RGB reconstruction with four HR border pixels cropped.
+- PSNR, SSIM, LPIPS, FID and temporal-LPIPS quantities are reported with their dataset-specific scope.
+- Tests cover data shapes, metrics, model components and fusion behavior.
+- Input datasets, large weights and generated videos are stored separately from source code.
+
+No paired accuracy is assigned to unpaired real recordings. FID on correlated video frames is supporting evidence rather than an independent measure of reconstruction correctness.

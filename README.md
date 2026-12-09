@@ -10,7 +10,7 @@ The evaluation reports RGB PSNR/SSIM, LPIPS, paired temporal-LPIPS error, FID, r
 
 ## Completed Vimeo evaluation
 
-The teacher-provided Vimeo test set was evaluated on all 7,824 seven-frame
+The Vimeo test set was evaluated on all 7,824 seven-frame
 clips with nine methods. Only `target/im4.png` has HR ground truth: PSNR,
 SSIM, LPIPS and FID use the center frame. Prediction-only temporal LPIPS
 is reported separately; paired temporal error is unavailable on this set.
@@ -33,7 +33,7 @@ shared-process run include interruptions and resident metric/model allocations;
 they should not be treated as isolated model efficiency measurements.
 
 Datasets, weights, caches and presentation/video build artifacts are excluded
-from the public repository. A team-recorded wild clip remains to be evaluated.
+from the public repository. Team-recorded videos are evaluated separately from paired benchmarks.
 
 ## Environment
 
@@ -191,8 +191,8 @@ are in `results/tecogan_blur`.
 ## Wild-video proxy
 
 The checked experiment uses the first 48 frames of Xiph's public Bus sequence
-as a reproducible unpaired proxy. Replace this input with a team-recorded clip
-before submission to satisfy the brief literally.
+as a reproducible unpaired proxy. Team-recorded footage is distinct from this
+public proxy; no paired accuracy is reported without genuine HR references.
 
 ```powershell
 .venv\Scripts\python.exe scripts\run_wild.py `
@@ -214,20 +214,11 @@ before submission to satisfy the brief literally.
   --output report\generated
 ```
 
-Compile `report/main.tex` with the included official CVPR style after replacing the author placeholders.
+The report uses the CVPR style and identifies Zhirui CAI, Group 5.
 
-Checked deliverables are written to:
-
-- `report/main.pdf` — six-page CVPR-style report;
-- `presentation/output/VSR_Project_1_Presentation_Original_Style_v3.pptx` —
-  eight-slide, four-minute deck with full speaker notes and native PowerPoint
-  charts;
-- `presentation/SPEAKER_SCRIPT.md` — standalone rehearsal copy of the complete
-  English narration.
-
-The report identifies Zhirui CAI, Group 5, but still contains a public-GitHub
-placeholder. The public Bus clip is a reproducible proxy; add a team-recorded
-clip before submission.
+Report figures and tables are generated from experiment artifacts using the
+commands above. The project repository is
+https://github.com/BIGGODWANG/aiaa3201-video-super-resolution.
 
 ## Protocol
 

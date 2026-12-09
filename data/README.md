@@ -1,9 +1,9 @@
 # Data
 
-## Teacher-provided Vimeo test archive (checked 2026-12-04)
+## Vimeo super-resolution test archive
 
 - Local: `data/vimeo_super_resolution_test.zip` (7,195,379,410 bytes).
-- Source: course SFTP server `10.13.160.36:22`, user `filedrop`; credentials are not stored here.
+- Source dataset: Vimeo-90K; this test archive provides seven LR frames and center-frame-only HR targets.
 - SHA-256: `0047b492b330b1fb3cb60565a14d05007364781b9f5284f2938396129e8c5f15`.
 - All ZIP members pass CRC; all 7,824 listed clips have seven LR frames and one center GT frame.
 - `low_resolution/`: 64x112 LR; `input/`: bicubic-upscaled inputs; `target/`: 256x448 GT **im4.png only**.
@@ -56,6 +56,5 @@ A reproducible public proxy is also included locally for pipeline verification:
 - Local artifact: the first 8,019,968 bytes of the stream, SHA-256
   `a8e770767b0f086c3816e2e4d2af2adbd76cc455a7904ae5471c8ac01277d2d3`
 - Decoded subset: the first 48 complete frames under `data/wild/bus_frames/`
-- Purpose: reproducible unpaired smoke/qualitative evaluation only; it does not
-  replace the project requirement for a team-recorded phone/webcam clip.
+- Purpose: reproducible unpaired qualitative evaluation. This public sequence is not team-recorded footage.
 
