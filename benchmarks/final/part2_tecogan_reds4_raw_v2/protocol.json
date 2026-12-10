@@ -1,0 +1,14 @@
+{
+  "feedback": "raw, output clipped",
+  "checkpoint_sha256": "20f6b2bc20a20346907ba67b61fa1194c92e3870089d9c7aa3f0bf55f94c2e98",
+  "benchmark": "results\\reds4_full",
+  "amp": true,
+  "crop_border": 4,
+  "warmup": 5,
+  "max_frames": null,
+  "compute_fid": true,
+  "fps": 24.0,
+  "fps_note": "assumed for review; does not affect paired metrics",
+  "standard_input_only": true,
+  "training": false
+}

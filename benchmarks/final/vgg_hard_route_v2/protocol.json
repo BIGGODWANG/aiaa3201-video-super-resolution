@@ -1,0 +1,40 @@
+{
+  "complete": true,
+  "scenes": [
+    "000",
+    "011",
+    "015",
+    "020"
+  ],
+  "frames": [
+    14,
+    20
+  ],
+  "targets": 28,
+  "pairs": 24,
+  "threshold": 0.1,
+  "tie": "PP",
+  "selection": "D>0.1 -> TecoGAN; otherwise PP; torch.where exact RGB copy, no output averaging",
+  "semantic_variant": "same raw selector AND texture probability>0.5 AND NOT protected text/face/person; no continuous eligible weighting",
+  "semantic_input": "PP output only, no GT",
+  "semantic_models": "existing SegFormer B0, PPOCRv3 DB text, YuNet face detector, existing thresholds and dilation",
+  "source": "VGG16 ImageNet relu3_3 normalized channel feature distance; bilinear HR distance before binary threshold",
+  "precision": "FP32 for both experts and VGG",
+  "weights_sha256": {
+    "basicvsr_pp": "db622b2fd4caae0a4c63ab5e54f1cfef7a62a0f3b8ad101aba2eae068d928549",
+    "tecogan": "20f6b2bc20a20346907ba67b61fa1194c92e3870089d9c7aa3f0bf55f94c2e98",
+    "vgg": "d4fd9c8367bca07c6eafc3606421034252325def35add86f095c353e9fc90949"
+  },
+  "methods": [
+    "basicvsr_pp",
+    "tecogan",
+    "vgg_hard",
+    "vgg_hard_semantic"
+  ],
+  "standard_input_only": true,
+  "training": false,
+  "previous_version": "results/vgg_disagreement_v1",
+  "scope": "single factor soft-to-hard comparison on same inputs; semantic restriction is an explicitly separate variant",
+  "GT_role": "evaluation only",
+  "limits": "Disagreement is not calibrated uncertainty. Detected protection does not prove detector recall. No temporal smoothing; hard switches may add seams or flicker."
+}

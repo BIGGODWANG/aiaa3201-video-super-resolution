@@ -1,0 +1,607 @@
+{
+  "exact_expert_copy_all_pixels": true,
+  "all_protected_pixels_equal_PP": true,
+  "fixed_v2_configuration": true,
+  "videos": [
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\000\\basicvsr_pp.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\000\\selector.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\000\\tecogan.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\000\\vgg_hard.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\000\\vgg_hard_semantic.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\001\\basicvsr_pp.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\001\\selector.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\001\\tecogan.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\001\\vgg_hard.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\001\\vgg_hard_semantic.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\002\\basicvsr_pp.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\002\\selector.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\002\\tecogan.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\002\\vgg_hard.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\002\\vgg_hard_semantic.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\003\\basicvsr_pp.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\003\\selector.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\003\\tecogan.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\003\\vgg_hard.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\003\\vgg_hard_semantic.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\004\\basicvsr_pp.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\004\\selector.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\004\\tecogan.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\004\\vgg_hard.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\004\\vgg_hard_semantic.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\005\\basicvsr_pp.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\005\\selector.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\005\\tecogan.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\005\\vgg_hard.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\005\\vgg_hard_semantic.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\006\\basicvsr_pp.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\006\\selector.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\006\\tecogan.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\006\\vgg_hard.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\006\\vgg_hard_semantic.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\007\\basicvsr_pp.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\007\\selector.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\007\\tecogan.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\007\\vgg_hard.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\007\\vgg_hard_semantic.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\008\\basicvsr_pp.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\008\\selector.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\008\\tecogan.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\008\\vgg_hard.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\008\\vgg_hard_semantic.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\009\\basicvsr_pp.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\009\\selector.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\009\\tecogan.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\009\\vgg_hard.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\009\\vgg_hard_semantic.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\010\\basicvsr_pp.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\010\\selector.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\010\\tecogan.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\010\\vgg_hard.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\010\\vgg_hard_semantic.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\011\\basicvsr_pp.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\011\\selector.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\011\\tecogan.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\011\\vgg_hard.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\011\\vgg_hard_semantic.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\012\\basicvsr_pp.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\012\\selector.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\012\\tecogan.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\012\\vgg_hard.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\012\\vgg_hard_semantic.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\013\\basicvsr_pp.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\013\\selector.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\013\\tecogan.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\013\\vgg_hard.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\013\\vgg_hard_semantic.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\014\\basicvsr_pp.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\014\\selector.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\014\\tecogan.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\014\\vgg_hard.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\014\\vgg_hard_semantic.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\015\\basicvsr_pp.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\015\\selector.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\015\\tecogan.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\015\\vgg_hard.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\015\\vgg_hard_semantic.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\016\\basicvsr_pp.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\016\\selector.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\016\\tecogan.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\016\\vgg_hard.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\016\\vgg_hard_semantic.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\017\\basicvsr_pp.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\017\\selector.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\017\\tecogan.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\017\\vgg_hard.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\017\\vgg_hard_semantic.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\018\\basicvsr_pp.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\018\\selector.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\018\\tecogan.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\018\\vgg_hard.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\018\\vgg_hard_semantic.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\019\\basicvsr_pp.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\019\\selector.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\019\\tecogan.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\019\\vgg_hard.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\019\\vgg_hard_semantic.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\020\\basicvsr_pp.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\020\\selector.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\020\\tecogan.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\020\\vgg_hard.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\020\\vgg_hard_semantic.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\021\\basicvsr_pp.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\021\\selector.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\021\\tecogan.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\021\\vgg_hard.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\021\\vgg_hard_semantic.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\022\\basicvsr_pp.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\022\\selector.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\022\\tecogan.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\022\\vgg_hard.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\022\\vgg_hard_semantic.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\023\\basicvsr_pp.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\023\\selector.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\023\\tecogan.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\023\\vgg_hard.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\023\\vgg_hard_semantic.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\024\\basicvsr_pp.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\024\\selector.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\024\\tecogan.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\024\\vgg_hard.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\024\\vgg_hard_semantic.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\025\\basicvsr_pp.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\025\\selector.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\025\\tecogan.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\025\\vgg_hard.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\025\\vgg_hard_semantic.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\026\\basicvsr_pp.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\026\\selector.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\026\\tecogan.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\026\\vgg_hard.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\026\\vgg_hard_semantic.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\027\\basicvsr_pp.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\027\\selector.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\027\\tecogan.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\027\\vgg_hard.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\027\\vgg_hard_semantic.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\028\\basicvsr_pp.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\028\\selector.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\028\\tecogan.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\028\\vgg_hard.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\028\\vgg_hard_semantic.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\029\\basicvsr_pp.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\029\\selector.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\029\\tecogan.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\029\\vgg_hard.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_reds_val_v2\\029\\vgg_hard_semantic.mp4",
+      "frames": 7
+    }
+  ]
+}

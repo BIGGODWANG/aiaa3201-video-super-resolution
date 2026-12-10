@@ -1,26 +1,9 @@
 # AI assistance disclosure
 
-This project used OpenAI Codex as a development assistant. The final submission authors remain responsible for every experiment, result, citation, claim, and line of submitted work.
+OpenAI Codex assisted with reviewing project requirements, developing and debugging experiment code, preparing tests, locating primary model and dataset sources, organizing experiments, drafting report text, translation and plotting automation.
 
-## Uses
+The course syllabus states under "Course AI Policy": "Allowed and encouraged with proper citations and prompt list." The prompt record is provided in [AI_PROMPTS.md](AI_PROMPTS.md).
 
-- reading the project brief and course reminder;
-- scaffolding and refactoring Python experiment code;
-- debugging checkpoint compatibility and memory use;
-- drafting tests, documentation, and report prose;
-- locating official model, dataset, paper, and CVPR-template sources;
-- generating plotting and LaTeX-table automation.
+Zhirui CAI / Group 5 remains responsible for the methods, data use, experiments, numerical results, citations, interpretation and final wording. AI assistance does not replace experimental evidence.
 
-## Human verification required before submission
-
-- replace the report author placeholders with the actual team members;
-- verify every numerical table against the generated CSV files;
-- inspect qualitative frames and select crops without cherry-picking;
-- record and add the team's own wild video if required by the instructor;
-- confirm citations, licenses, and dataset use;
-- edit the report and presentation into the team's own final explanation;
-- disclose AI use according to the course's current policy.
-
-## Reproducibility trail
-
-The repository keeps executable commands, tests, environment metadata, checkpoint hashes, dataset hashes, and generated CSV tables. This provides a stronger audit trail than copying model-generated text or numbers into the submission manually.
+The reproducibility trail consists of executable commands, environment records, checkpoint and dataset hashes, generated metrics and plotting scripts. Primary research sources are cited separately in the report and THIRD_PARTY.md.

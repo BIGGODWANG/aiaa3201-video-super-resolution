@@ -1,5 +1,31 @@
 # Third-party components
 
+## Complete Part 3 additions
+
+- `src/vsr_project/basicvsr_pp.py` adapts OpenMMLab MMagic's BasicVSRPlusPlusNet
+  under Apache-2.0, retaining checkpoint keys and replacing MMCV DCNv2 with
+  `torchvision.ops.deform_conv2d`. Source:
+  https://github.com/open-mmlab/mmagic/blob/main/mmagic/models/editors/basicvsr_plusplus_net/basicvsr_plusplus_net.py
+- BasicVSR++ REDS4 pretrained weights:
+  https://download.openmmlab.com/mmediting/restorers/basicvsr_plusplus/basicvsr_plusplus_c64n7_8x1_600k_reds4_20210217-db622b2f.pth
+- Semantic regions use NVIDIA SegFormer-B0 fine-tuned on ADE20K, with local
+  Transformers inference. Canonical model:
+  https://huggingface.co/nvidia/segformer-b0-finetuned-ade-512-512
+  The download used the same repository via hf-mirror.com because canonical
+  downloads reset their connections. The source is not trained by this project.
+- Scene-text detection uses OpenCV Zoo's PP-OCRv3 English text detector;
+  preprocessing follows the official example, without a text recognition model:
+  https://github.com/opencv/opencv_zoo/tree/main/models/text_detection_ppocr
+- Face protection uses OpenCV Zoo's pretrained YuNet detector:
+  https://github.com/opencv/opencv_zoo/tree/main/models/face_detection_yunet
+- Source/reference downloads are for verification and implementation, not an
+  endorsement. Pretrained weights remain outside version control. The local
+  `checkpoints/part3_provenance.json` records actual downloaded file hashes.
+
+The risk/gating MLP and training/evaluation scripts are original project code.
+Semantic detectors can miss small text/faces; hard protection applies to detected
+pixels, not a guarantee of perfect semantic recognition.
+
 The project uses pretrained research models through small inference adapters.
 
 ## BasicVSR

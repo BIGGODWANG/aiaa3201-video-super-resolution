@@ -1,0 +1,80 @@
+{
+  "tecogan": {
+    "psnr": {
+      "improved_sequences": 0,
+      "equal_sequences": 0,
+      "worse_sequences": 30,
+      "mean_oriented_gain": -8.512202240391266
+    },
+    "ssim": {
+      "improved_sequences": 0,
+      "equal_sequences": 0,
+      "worse_sequences": 30,
+      "mean_oriented_gain": -0.25027262366194375
+    },
+    "lpips": {
+      "improved_sequences": 15,
+      "equal_sequences": 0,
+      "worse_sequences": 15,
+      "mean_oriented_gain": 0.001769817549557913
+    },
+    "tlpips_error": {
+      "improved_sequences": 13,
+      "equal_sequences": 0,
+      "worse_sequences": 17,
+      "mean_oriented_gain": 0.0014269620180130005
+    }
+  },
+  "vgg_hard": {
+    "psnr": {
+      "improved_sequences": 0,
+      "equal_sequences": 0,
+      "worse_sequences": 30,
+      "mean_oriented_gain": -8.499817828484984
+    },
+    "ssim": {
+      "improved_sequences": 0,
+      "equal_sequences": 0,
+      "worse_sequences": 30,
+      "mean_oriented_gain": -0.2497827388828705
+    },
+    "lpips": {
+      "improved_sequences": 15,
+      "equal_sequences": 0,
+      "worse_sequences": 15,
+      "mean_oriented_gain": 0.0018289586263043546
+    },
+    "tlpips_error": {
+      "improved_sequences": 13,
+      "equal_sequences": 0,
+      "worse_sequences": 17,
+      "mean_oriented_gain": 0.0014134974943266977
+    }
+  },
+  "vgg_hard_semantic": {
+    "psnr": {
+      "improved_sequences": 0,
+      "equal_sequences": 3,
+      "worse_sequences": 27,
+      "mean_oriented_gain": -3.153885486217648
+    },
+    "ssim": {
+      "improved_sequences": 0,
+      "equal_sequences": 3,
+      "worse_sequences": 27,
+      "mean_oriented_gain": -0.06724641486135735
+    },
+    "lpips": {
+      "improved_sequences": 24,
+      "equal_sequences": 3,
+      "worse_sequences": 3,
+      "mean_oriented_gain": 0.009713309932322726
+    },
+    "tlpips_error": {
+      "improved_sequences": 23,
+      "equal_sequences": 3,
+      "worse_sequences": 4,
+      "mean_oriented_gain": 0.00497141501141919
+    }
+  }
+}

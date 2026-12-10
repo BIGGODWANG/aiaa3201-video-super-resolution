@@ -256,10 +256,11 @@ def infer_tecogan(
             device_type=device.type, dtype=torch.float16, enabled=amp_enabled
         ):
             current_sr = model.step(current_lr, previous_lr, previous_sr)
-        current_sr = current_sr.clamp(0.0, 1.0)
+        # Official inference feeds the raw generator state into the next frame.
+        # Clamp only exported images; clipping feedback changes the recurrence.
         if position >= warmup:
             outputs.append(
-                current_sr[0].permute(1, 2, 0).float().cpu().numpy()
+                current_sr.clamp(0.0, 1.0)[0].permute(1, 2, 0).float().cpu().numpy()
             )
         previous_lr, previous_sr = current_lr, current_sr
     return np.stack(outputs).astype(np.float32, copy=False)

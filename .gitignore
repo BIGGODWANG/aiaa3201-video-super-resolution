@@ -8,6 +8,9 @@ tmp/
 src/*.egg-info/
 .env
 .env.*
+/delivery/
+/PROJECT_STATUS.md
+/docs/history/
 
 # Local course materials and presentation/video build artifacts.
 /*.pdf

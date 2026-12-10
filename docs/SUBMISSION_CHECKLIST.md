@@ -1,23 +1,18 @@
-# Submission checklist
+# Submission materials
 
-The implementation, experiments, report, figures, public-video proxy, and
-four-minute presentation are complete and checked. The remaining items require
-team-specific information or external publication authority:
+Canvas receives the final English report. Code, experiment records, visual assets and processed videos are distributed through the GitHub repository and its final Release, as requested by the author.
 
-1. Replace `Student Name 1`, `Student Name 2`, and the example emails in
-   `report/main.tex`, then rebuild `report/main.pdf`.
-2. Replace the same names on slide 1 of the presentation.
-3. Record an original indoor or outdoor phone/webcam clip, extract it with
-   `scripts/extract_video.py`, and run `scripts/run_wild.py`. Keep the public
-   Bus result as the reproducible proxy, but do not present it as team-recorded.
-4. Create a public GitHub repository, push the source and documentation without
-   the ignored datasets/checkpoints/results, and insert the URL in the report
-   and final presentation slide.
-5. Confirm the course's current AI-disclosure rule and edit
-   `docs/AI_USAGE.md` if the instructor requests a different format.
-6. Record the four-minute presentation using the timing notes embedded in the
-   PPTX. The current notes total approximately 3 minutes 55 seconds.
+| Material | Location |
+|---|---|
+| Runnable implementation and export/evaluation/plotting scripts | src/vsr_project/ and scripts/ |
+| Dependency and execution instructions | README.md, requirements.txt, pyproject.toml |
+| Final source measurements and protocols | benchmarks/final/ |
+| All mandatory processed videos and visualization bundle | GitHub final Release attachments |
+| Full-resolution uncertainty/Boolean masks and locally trained compact model | GitHub final Release reproducibility archive |
+| Exact clip/method coverage, file hashes and archive verification | Release inventory and SHA256SUMS.txt |
+| Final English, Chinese and visual evidence PDFs | Release results archive; English PDF also submitted to Canvas |
+| Checkpoint/data sources and licenses | checkpoints/README.md, data/README.md, THIRD_PARTY.md |
+| AI assistance and substantive prompts | docs/AI_USAGE.md, docs/AI_PROMPTS.md |
+| Requirement-by-requirement verification | docs/FINAL_SUBMISSION_AUDIT.md |
 
-Do not upload the `data/`, `results/`, `.cache/`, `.venv/`, or large checkpoint
-files. Their provenance, hashes, and reproduction commands are already
-documented.
+Part 1 and Part 2 use six report methods; EDVR/TecoGAN are the required Part 2 models. Part 3 Direction C is a four-system FP32 comparison with BasicVSR++ as the fidelity expert. Legacy Real-ESRGAN fusion experiments are separate historical work. Training/fine-tuning, MC Dropout, directions A/B and arXiv upload are not mandatory additions to the final study.

@@ -1,0 +1,9 @@
+dataset,targets,method,fid
+vgg_hard_route_v2,28,basicvsr_pp,1.1166211366653442
+vgg_hard_route_v2,28,tecogan,21.43510627746582
+vgg_hard_route_v2,28,vgg_hard,21.43826675415039
+vgg_hard_route_v2,28,vgg_hard_semantic,3.510014772415161
+vgg_hard_reds_val_v2,210,basicvsr_pp,2.04948091506958
+vgg_hard_reds_val_v2,210,tecogan,23.228553771972656
+vgg_hard_reds_val_v2,210,vgg_hard,23.194910049438477
+vgg_hard_reds_val_v2,210,vgg_hard_semantic,6.112327575683594

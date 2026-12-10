@@ -1,0 +1,78 @@
+{
+  "aggregate_28_frames": {
+    "basicvsr_pp": {
+      "psnr": 31.561980799752856,
+      "ssim": 0.8955945988761952,
+      "lpips": 0.1562130379357508,
+      "tlpips_error": 0.010375558398663998
+    },
+    "tecogan": {
+      "psnr": 22.130435478836752,
+      "ssim": 0.6428584854747925,
+      "lpips": 0.17441139583076748,
+      "tlpips_error": 0.009643427406748136
+    },
+    "vgg_hard": {
+      "psnr": 22.1455314731244,
+      "ssim": 0.6438476587055005,
+      "lpips": 0.17464289973889077,
+      "tlpips_error": 0.009849865299959978
+    },
+    "vgg_hard_semantic": {
+      "psnr": 29.314338262663007,
+      "ssim": 0.8498630223520538,
+      "lpips": 0.14734722647283757,
+      "tlpips_error": 0.006024177496631941
+    }
+  },
+  "selection_statistics": [
+    {
+      "scene": "000",
+      "raw_TecoGAN_fraction": 0.9243218315972223,
+      "semantic_TecoGAN_fraction": 0.37641880580357145,
+      "protected_fraction": 0.0002118985615079365,
+      "eligible_fraction": 0.37651274181547617,
+      "max_difference_from_v1_distance": 0.0,
+      "protected_max_abs_error": 0.0,
+      "all_pixels_exact_expert_copies": true
+    },
+    {
+      "scene": "011",
+      "raw_TecoGAN_fraction": 0.9794568452380953,
+      "semantic_TecoGAN_fraction": 0.008474237351190477,
+      "protected_fraction": 0.13478856646825396,
+      "eligible_fraction": 0.008474237351190477,
+      "max_difference_from_v1_distance": 0.0,
+      "protected_max_abs_error": 0.0,
+      "all_pixels_exact_expert_copies": true
+    },
+    {
+      "scene": "015",
+      "raw_TecoGAN_fraction": 0.9434314546130952,
+      "semantic_TecoGAN_fraction": 0.03474531870039683,
+      "protected_fraction": 0.0017201450892857142,
+      "eligible_fraction": 0.03475043402777778,
+      "max_difference_from_v1_distance": 0.0,
+      "protected_max_abs_error": 0.0,
+      "all_pixels_exact_expert_copies": true
+    },
+    {
+      "scene": "020",
+      "raw_TecoGAN_fraction": 0.94759765625,
+      "semantic_TecoGAN_fraction": 0.13803555927579364,
+      "protected_fraction": 0.024640221974206348,
+      "eligible_fraction": 0.1380423797123016,
+      "max_difference_from_v1_distance": 0.0,
+      "protected_max_abs_error": 0.0,
+      "all_pixels_exact_expert_copies": true
+    }
+  ],
+  "selector_diagnosis": {
+    "raw_selected_fraction": 0.9487019469246032,
+    "semantic_selected_fraction": 0.1394184802827381,
+    "semantic_eligible_fraction": 0.13944494822668652,
+    "fraction_of_all_pixels_excluded_by_disagreement_beyond_semantics": 2.646794394842167e-05,
+    "eligible_pixels_kept_fraction": 0.9998101907291371,
+    "conclusion": "At this fixed threshold, semantic selector almost equals eligibility; cannot attribute improvement to disagreement selection."
+  }
+}

@@ -1,6 +1,6 @@
-# Experiment plan
+# Evaluation protocol
 
-## Required evidence
+## Evaluation components
 
 - Part 1: Bicubic, Lanczos, compact EDSR, and temporal averaging.
 - Part 2: a temporally aligned VSR model and a perceptual SR model using official pretrained weights.
@@ -25,10 +25,6 @@ For paired evaluation, this repository reports three temporal LPIPS quantities:
 
 The direct temporal value measures change but includes true scene motion. The paired error is the primary flicker indicator. FID should be interpreted only on sufficiently large frame sets; a six-frame smoke test is not substantive evidence.
 
-## High-score extension
+## Analysis
 
-- Run at least three additional REDS validation sequences.
-- Compare stable and perceptual models under both fidelity and perceptual metrics.
-- Ablate the maximum fusion weight and each uncertainty term.
-- Include a negative result and explain the failure mechanism.
-
+Fusion analysis compares stable and perceptual experts, maximum blend weights, and component ablations. Negative results and failure mechanisms are retained alongside quantitative and qualitative comparisons.

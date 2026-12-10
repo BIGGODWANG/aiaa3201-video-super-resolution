@@ -1,9 +1,9 @@
 # Data
 
-## Teacher-provided Vimeo test archive (checked 2026-12-04)
+## Vimeo super-resolution test archive
 
 - Local: `data/vimeo_super_resolution_test.zip` (7,195,379,410 bytes).
-- Source: course SFTP server `10.13.160.36:22`, user `filedrop`; credentials are not stored here.
+- Source dataset: Vimeo-90K; seven LR frames and center-frame-only HR targets.
 - SHA-256: `0047b492b330b1fb3cb60565a14d05007364781b9f5284f2938396129e8c5f15`.
 - All ZIP members pass CRC; all 7,824 listed clips have seven LR frames and one center GT frame.
 - `low_resolution/`: 64x112 LR; `input/`: bicubic-upscaled inputs; `target/`: 256x448 GT **im4.png only**.
@@ -48,6 +48,12 @@ data/
 ## Wild video
 
 Put an original handheld clip under `data/wild/` and extract ordered frames with `scripts/extract_video.py`. Do not report paired fidelity metrics for wild clips without ground truth.
+
+Six team-recorded night-time phone MP4s were provided locally on 2026-12-07.
+`scripts/run_phone_evaluation.py` processes them without replacing the originals;
+source filenames, sizes, FPS and SHA-256 values are recorded in result manifests.
+See `docs/PHONE_EVALUATION.md` for the source mapping and explicit pre-resizing
+protocol. These recordings and generated videos are excluded from the repository.
 
 A reproducible public proxy is also included locally for pipeline verification:
 

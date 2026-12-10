@@ -1,0 +1,45 @@
+{
+  "complete": true,
+  "unique_sequences": 7824,
+  "center_targets": 7824,
+  "inferred_frames": 54768,
+  "adjacent_prediction_pairs": 46944,
+  "fid_real_samples": 7824,
+  "fid_fake_samples": 7824,
+  "same_test_list_order": true,
+  "finite_metrics": true,
+  "no_GT_temporal_error": true,
+  "new_metrics": {
+    "sequence": "ALL",
+    "method": "tecogan",
+    "frames": "7824",
+    "inferred_frames": "54768",
+    "psnr": "24.50909478646203",
+    "ssim": "0.7593830736560155",
+    "lpips": "0.1153008335288795",
+    "tlpips_pred": "0.07000977878748536",
+    "seconds_per_frame": "0.013771937076392389",
+    "peak_vram_mb": "287.921875",
+    "fid": "8.975744247436523"
+  },
+  "old_metrics": {
+    "sequence": "ALL",
+    "method": "tecogan",
+    "frames": "7824",
+    "inferred_frames": "54768",
+    "psnr": "24.510386424531077",
+    "ssim": "0.7594915205548838",
+    "lpips": "0.11521682084833336",
+    "tlpips_pred": "0.0700016271527119",
+    "seconds_per_frame": "0.021472578896663798",
+    "peak_vram_mb": "2151.28564453125",
+    "fid": "8.984583854675293"
+  },
+  "delta_new_minus_old": {
+    "psnr": -0.0012916380690484175,
+    "ssim": -0.00010844689886824188,
+    "lpips": 8.401268054614164e-05,
+    "tlpips_pred": 8.151634773467809e-06,
+    "fid": -0.008839607238769531
+  }
+}

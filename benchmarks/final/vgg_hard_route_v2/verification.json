@@ -1,0 +1,87 @@
+{
+  "exact_expert_copy_all_pixels": true,
+  "all_protected_pixels_equal_PP": true,
+  "distance_reproduces_v1": true,
+  "videos": [
+    {
+      "file": "results\\vgg_hard_route_v2\\000\\basicvsr_pp.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_route_v2\\000\\selector.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_route_v2\\000\\tecogan.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_route_v2\\000\\vgg_hard.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_route_v2\\000\\vgg_hard_semantic.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_route_v2\\011\\basicvsr_pp.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_route_v2\\011\\selector.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_route_v2\\011\\tecogan.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_route_v2\\011\\vgg_hard.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_route_v2\\011\\vgg_hard_semantic.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_route_v2\\015\\basicvsr_pp.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_route_v2\\015\\selector.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_route_v2\\015\\tecogan.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_route_v2\\015\\vgg_hard.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_route_v2\\015\\vgg_hard_semantic.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_route_v2\\020\\basicvsr_pp.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_route_v2\\020\\selector.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_route_v2\\020\\tecogan.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_route_v2\\020\\vgg_hard.mp4",
+      "frames": 7
+    },
+    {
+      "file": "results\\vgg_hard_route_v2\\020\\vgg_hard_semantic.mp4",
+      "frames": 7
+    }
+  ]
+}

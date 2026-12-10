@@ -1,0 +1,33 @@
+[
+  {
+    "file": "09c4f9283f01826a1600ec02d5ae577a.mp4",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "frames": 310,
+    "seconds": 10.333333333333334,
+    "sha256": "ae272f9a2f48c03d4f60c1b03f90778308039eb1d1a7211e85052d952d5b4d1d",
+    "id": "selfie"
+  },
+  {
+    "file": "5083e2f7ba7836081caffdf0312a941c.mp4",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "frames": 325,
+    "seconds": 10.833333333333334,
+    "sha256": "97beebbad31a56bd29d1ebb9a1df529bf68e2fc60596df2cb11b66a4ebf927f2",
+    "id": "plant"
+  },
+  {
+    "file": "dbb057eceee9ab5ac2a766155207c223.mp4",
+    "width": 720,
+    "height": 1280,
+    "fps": 30.0,
+    "frames": 363,
+    "seconds": 12.1,
+    "sha256": "9d371a65ec97a326fa96cdfa6bbc2b3356308884a95af1e12dc805929e2a5e01",
+    "id": "keyboard",
+    "rotation_ccw_degrees": 90
+  }
+]
