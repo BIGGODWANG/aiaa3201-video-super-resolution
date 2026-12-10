@@ -14,7 +14,7 @@
 | PSNR/SSIM、LPIPS、FID、时间指标 | Part1/2均有；Part3原四指标加同FP32/掩码/裁边的全28/210目标FID，先复现每场景每方法原PSNR/SSIM |
 | CVPR 6–8页正文、摘要末代码链接 | 英文正文8页＋参考1页，代码链接在摘要末；中文10页、图解8页为补充 |
 | 指定文献、方法、实验图表、结论/局限/未来工作 | 21篇引用覆盖全部16篇指定文献；流程、同坐标放大、统一色标、34场景逐视频证据 |
-| 可运行代码与README、来源与AI说明 | 当前src/scripts/tests、依赖、模型与数据来源、AI_USAGE及实质提示记录；13项VGG/硬选择/Teco定向测试通过 |
+| 可运行代码与README、来源与AI说明 | 当前src/scripts/tests、依赖、模型与数据来源、AI_USAGE及实质提示记录；清理后19项最终代码测试通过 |
 | 在线代码及大附件 | 仓库和final-2026-12-10 Release；发布后的实际公开状态、附件字节数/哈希见 release_verification.json 与最终在线核实记录 |
 
 发布入口：https://github.com/BIGGODWANG/aiaa3201-video-super-resolution
@@ -29,7 +29,7 @@
 - FID采用全目标直接浮点重建输出，未用有损MP4或代表帧替代；28帧小样本且相关，不跨数据集比较分数大小。
 - Vimeo仅中心GT，不虚构成对时间误差；Wild无配准GT，不虚构PSNR/SSIM/FID。REDS/Vimeo 24fps为演示假设，Wild沿用记录帧率。
 - MC Dropout、方向A/B、重新训练GAN、arXiv均为未做或选做项；完成方向C已覆盖探索要求。人工受损继续暂停。
-- 旧Real-ESRGAN融合及其历史实验不属于本版正文。原CSV保留补充方法行用于溯源，当前TecoGAN成绩以两个raw_v2独立目录为准。
+- 旧Real-ESRGAN融合及其历史实验不属于本版正文。最终CSV仅保留最终方法；过期TecoGAN行已移出，当前成绩以两个raw_v2独立目录为准。
 - 最新版第2页的导航轨迹与navigation_results.zip用语与VSR不符；遵循第5页明确的处理视频要求及作者指定的Canvas仅交report方式，不虚构导航轨迹。
 - Reminder所述4分钟录屏属于早期课堂展示，本轮未核实此前是否已交；遵守作者不再更新PPT/讲稿的要求，不另制录屏。原始数据与第三方下载权重使用引用来源，不重传；自训compact EDSR权重在复现附件。
 

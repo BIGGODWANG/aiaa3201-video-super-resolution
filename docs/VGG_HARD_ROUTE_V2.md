@@ -1,39 +1,21 @@
-# VGG分歧逐像素硬选择 v2
+# Final Direction C: pixel-wise hard selection
 
-按用户新要求重做方案一。输出图像中的每个RGB像素直接复制BasicVSR++或TecoGAN之一，无线性加权、无边界羽化。上一版连续融合只留作历史记录。
 
-## 固定不确定性
-沿用冻结VGG16 ImageNet1K V1的relu3_3特征、ImageNet输入标准化和通道L2归一化距离：D=0.5×sum((normalize(A)-normalize(B))²)。D为0–1的模型分歧分数，双线性恢复至HR分辨率；有邻域感受野，不是独立RGB像素误差或校准概率。
 
-## 两个明确的硬选择版本
-1. 分歧硬选择：D>0.1取TecoGAN，否则取BasicVSR++；相等时取BasicVSR++。
-2. 语义约束硬选择：在上述条件上再要求现有SegFormer纹理概率>0.5，并排除现有文字/人脸/人物检测保护区。检测输入仅为BasicVSR++输出，不用GT。语义资格只转成布尔许可，不作为连续权重。
+Frozen BasicVSR++ and TecoGAN receive the same LR sequence. Frozen VGG16 ImageNet relu3_3 features are normalized channel-wise; D=0.5*sum((normalize(fP)-normalize(fG))^2), bilinearly resized to HR and bounded to0–1. The raw selector chooses TecoGAN where D>0.1, otherwise BasicVSR++ (ties stay with fidelity).
 
-阈值0.1来自上一版alpha=D/(D+0.1)在alpha=0.5处的同一决策边界，未根据本轮GT指标调整。第二组单独标注，避免把硬选择变化和语义保护变化混成一个因素。语义保护对检测到的位置强制完整复制BasicVSR++，但不代表检测无漏检。
 
-## 控制与输出
-同REDS4的000/011/015/020各14–20帧，共28目标、24相邻对；两个专家重算，均FP32，同权重/输入/预热/裁边4/LPIPS协议。D逐元素与v1缓存比较，允许数值误差<1e-4。指标对照仅纯PP、纯TecoGAN、分歧硬选择、语义硬选择，不生成新的线性混合结果。
 
-入口：scripts/evaluate_vgg_hard_route.py。输出results/vgg_hard_route_v2/：
-- 每视频combined.png：该7帧指标+第17帧GT/专家/两硬选择结果/不确定性/二值选择。
-- 每视频uncertainty.png：PP参照、不确定性热图、原始二值选择、语义限制后的二值选择；白色取TecoGAN，黑色取PP。
-- maps.npz保留7帧float32分歧及原始/语义二值掩码、保护和资格图；每帧单独热图PNG/二值PNG，D图统一0–1色标。
-- 原始输出与选择视频；metrics.csv、summary.json、protocol.json、verification.json。
+The separate semantic system additionally requires frozen SegFormer texture probability>0.5 and excludes detected text/face/person protection. Every RGB pixel is copied exactly from one expert. No continuous output blend, learned router, MC Dropout, temporal smoothing or threshold fitting is implemented in the final tree.
 
-验证：硬选择3项新测试+原VGG4项共7项通过，覆盖精确RGB来源、阈值等号、保护优先、资格禁止及非法输入。真实像素通过torch.where逐元素核对，保护区与PP精确相等；视频逐帧解码。GT仅评价，不决定路由。MC Dropout仍暂停，不训练、不调测试阈值、不改正式报告。
 
-## 本轮结果（2026-12-10）
 
-四段28帧、16条指标完成，20个7帧视频完整解码；全部真实像素检查均为专家完整RGB复制，检测保护区编码前与PP差为0。D与v1逐元素最大差为0；7项测试通过，无训练或GT调参。
+Run scripts/evaluate_vgg_hard_route.py on REDS4 frames14–20 (28 targets/24 pairs), and scripts/evaluate_vgg_hard_reds_val.py on the fixed30 validation clips (210 targets/180 pairs). Both use FP32 experts, crop4 and identical masks/rules. No old experiment cache is required. See README.md for asset acquisition and exact commands. Existing output protocols are protected from accidental overwrite.
 
-纯PP：31.561981 PSNR、.895595 SSIM、.156213 LPIPS、.010376时间误差。
-纯硬选择：22.145531、.643848、.174643、.009850；近乎全图选择TecoGAN，未改善空间质量。
-语义硬选择：29.314338、.849863、.147347、.006024；LPIPS和时间距离误差下降，但PSNR/SSIM下降，不称全面改善或无闪烁。
 
-原始选择TecoGAN约94.870%像素，语义后约13.942%；分歧阈值在语义资格之外只额外排除约0.00265%全图像素，保留了约99.9810%语义合格像素。因此当前选择主要由语义掩码决定，尚不能把收益归因于有效的不确定性识别。阈值保持0.1，未据测试成绩调参。
 
-## 扩展验证
+Outputs include four-method PSNR/SSIM/LPIPS/temporal-distance metrics, shared0–1 uncertainty maps, Boolean selectors, exact-copy verification and full-decode videos. scripts/complete_part3_fid.py reconstructs the same expert outputs with frozen saved masks and verifies original PSNR/SSIM before computing all-target FID.
 
-用户要求更多数据，并接受单项指标改善。扩展至官方REDS validation的30段各7连续帧，共210目标、180相邻对。只扩展数据；模型、阈值、语义规则、精度及裁边保持v2固定。数据与此前REDS4分开统计，官方预训练可能见过REDS validation，不称完全未见的盲测。
 
-后台入口scripts/run_vgg_hard_reds_val_background.ps1，输出results/vgg_hard_reds_val_v2。每视频仍提供四指标条形图+代表帧/不确定性/选择图，并导出全部像素分歧与二值掩码。不生成线性混合图，不修改报告或恢复MC实验。improvement_counts.json保存相对PP每项指标改善/持平/恶化视频数，保留所有视频，不筛选有利样本。
+
+On28/210 targets, semantic selection improves mean LPIPS and temporal-distance error, with lower PSNR/SSIM and worse FID. Thresholding retains nearly all semantically eligible pixels, so the current result does not isolate an independent disagreement benefit. The score is not calibrated uncertainty. Official pretraining may have used REDS validation; no unseen-pretraining claim is made.

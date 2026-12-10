@@ -11,14 +11,6 @@ MODELS = {
         "url": "https://download.openmmlab.com/mmediting/restorers/edvr/edvrm_x4_8x4_600k_reds_20210625-e29b71b5.pth",
         "filename": "edvrm_x4_8x4_600k_reds_20210625-e29b71b5.pth",
     },
-    "basicvsr": {
-        "url": "https://download.openmmlab.com/mmediting/restorers/basicvsr/basicvsr_reds4_20120409-0e599677.pth",
-        "filename": "basicvsr_reds4_20120409-0e599677.pth",
-    },
-    "realesrgan": {
-        "url": "https://github.com/xinntao/Real-ESRGAN/releases/download/v0.1.0/RealESRGAN_x4plus.pth",
-        "filename": "RealESRGAN_x4plus.pth",
-    },
     "tecogan_tf": {
         "url": "https://ge.in.tum.de/download/data/TecoGAN/model.zip",
         "filename": "TecoGAN_model.zip",

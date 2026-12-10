@@ -22,15 +22,15 @@
   endorsement. Pretrained weights remain outside version control. The local
   `checkpoints/part3_provenance.json` records actual downloaded file hashes.
 
-The risk/gating MLP and training/evaluation scripts are original project code.
+The final Boolean routing and evaluation utilities are original project code.
 Semantic detectors can miss small text/faces; hard protection applies to detected
 pixels, not a guarantee of perfect semantic recognition.
 
 The project uses pretrained research models through small inference adapters.
 
-## BasicVSR
+## Shared recurrent/alignment primitives
 
-`src/vsr_project/basicvsr.py` is an independent, dependency-light adaptation of the BasicVSR network definition in OpenMMLab MMagic, commit `0a560bba9b79ebe78574e1d4cbbdd0e798e63568`:
+`src/vsr_project/backbone.py` contains shared SPyNet, residual, pixel-shuffle and flow-warping primitives adapted from the BasicVSR network definition in OpenMMLab MMagic, commit `0a560bba9b79ebe78574e1d4cbbdd0e798e63568`:
 
 - https://github.com/open-mmlab/mmagic/blob/0a560bba9b79ebe78574e1d4cbbdd0e798e63568/mmagic/models/editors/basicvsr/basicvsr_net.py
 - https://github.com/open-mmlab/mmagic/blob/0a560bba9b79ebe78574e1d4cbbdd0e798e63568/LICENSE
@@ -54,15 +54,6 @@ OpenMMLab contributors.
 
 EDVR paper: Xintao Wang et al., "EDVR: Video Restoration with Enhanced
 Deformable Convolutional Networks," CVPR Workshops 2019.
-
-## Real-ESRGAN
-
-Real-ESRGAN inference uses the official `RealESRGAN_x4plus.pth` checkpoint through the Spandrel architecture loader. Real-ESRGAN is distributed under the BSD 3-Clause license.
-
-- https://github.com/xinntao/Real-ESRGAN
-- https://github.com/chaiNNer-org/spandrel
-
-Real-ESRGAN paper: Xintao Wang et al., "Real-ESRGAN: Training Real-World Blind Super-Resolution with Pure Synthetic Data," ICCV Workshops 2021.
 
 ## TecoGAN
 

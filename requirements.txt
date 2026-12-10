@@ -2,7 +2,6 @@ numpy>=1.26,<3
 opencv-python>=4.10
 torch>=2.1
 torchvision>=0.16
-spandrel>=0.4
 lpips>=0.1.4
 torchmetrics[image]>=1.8
 torch-fidelity>=0.3

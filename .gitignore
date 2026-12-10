@@ -29,3 +29,5 @@ results/**
 checkpoints/**
 !checkpoints/README.md
 
+
+/local_archive/

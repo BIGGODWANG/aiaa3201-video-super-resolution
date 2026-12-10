@@ -13,20 +13,17 @@ import numpy as np
 import torch
 
 from vsr_project.baselines import bicubic, lanczos, temporal_average
-from vsr_project.basicvsr import infer_basicvsr, load_basicvsr
 from vsr_project.edvr import infer_edvr, load_edvr
-from vsr_project.fusion import adaptive_fusion
 from vsr_project.io import write_rgb, write_video
 from vsr_project.metrics import crop_border, evaluate_sequence
 from vsr_project.models import infer_sequence, load_compact_edsr
 from vsr_project.perceptual_metrics import FIDEvaluator, LPIPSEvaluator
 from vsr_project.pipeline import select_device
-from vsr_project.realesrgan import infer_realesrgan, load_realesrgan
 from vsr_project.tecogan import infer_tecogan, load_tecogan
 
 ROOT = "vimeo_super_resolution_test/"
 METHODS = ["bicubic", "lanczos", "temporal_aligned", "compact_edsr", "edvr",
-           "basicvsr", "realesrgan", "tecogan", "adaptive_hybrid"]
+           "tecogan"]
 FID_STATES = [f"{kind}_features_{stat}" for kind in ("real", "fake")
               for stat in ("sum", "cov_sum", "num_samples")]
 
@@ -83,8 +80,6 @@ def main() -> None:
     models = {
         "compact_edsr": load_compact_edsr(checkpoints / "compact_edsr_x4.pt", 4, device),
         "edvr": load_edvr(checkpoints / "edvrm_x4_8x4_600k_reds_20210625-e29b71b5.pth", device),
-        "basicvsr": load_basicvsr(checkpoints / "basicvsr_reds4_20120409-0e599677.pth", device),
-        "realesrgan": load_realesrgan(checkpoints / "RealESRGAN_x4plus.pth", device),
         "tecogan": load_tecogan(checkpoints / "TecoGAN_official_x4.pth", device),
     }
     lpips = LPIPSEvaluator(device)
@@ -105,7 +100,7 @@ def main() -> None:
                          "temporal": "prediction-only LPIPS within each seven-frame clip; no GT temporal error",
                          "fid": "center frames only" if args.compute_fid else "not computed",
                          "demo_fps": 24, "demo_fps_note": "playback assumption, not source metadata",
-                         "amp": True, "fusion_max_weight": 0.35},
+                         "amp": True},
             "torch": torch.__version__, "device": str(device),
             "gpu": torch.cuda.get_device_name(device) if device.type == "cuda" else None,
             "complete": False,
@@ -158,23 +153,15 @@ def main() -> None:
                     prediction = infer_sequence(models[method], lr, device)
                 elif method == "edvr":
                     prediction = infer_edvr(models[method], lr, device, batch_size=2)
-                elif method == "basicvsr":
-                    prediction = infer_basicvsr(models[method], lr, device)
-                elif method == "realesrgan":
-                    prediction = infer_realesrgan(models[method], lr, device)
                 elif method == "tecogan":
                     prediction = infer_tecogan(models[method], lr, device)
                 else:
-                    prediction = adaptive_fusion(predictions["basicvsr"], predictions["realesrgan"])[0]
+                    raise ValueError(method)
                 if device.type == "cuda":
                     torch.cuda.synchronize()
                 elapsed = time.perf_counter() - tick
-                if method == "adaptive_hybrid":
-                    elapsed += runtimes["basicvsr"] + runtimes["realesrgan"]
                 runtimes[method] = elapsed
                 peak = torch.cuda.max_memory_allocated() / 2**20 if device.type == "cuda" else 0
-                if method in {"basicvsr", "realesrgan"}:
-                    predictions[method] = prediction
                 if not np.isfinite(prediction).all():
                     raise ValueError(f"Nonfinite predictions: {sequence}/{method}")
                 center = crop_border(prediction[3:4], 4)

@@ -11,16 +11,10 @@ def normalized_disagreement(a: torch.Tensor, b: torch.Tensor) -> torch.Tensor:
     na, nb = F.normalize(a, dim=1, eps=1e-8), F.normalize(b, dim=1, eps=1e-8)
     return (0.5 * (na-nb).square().sum(1, keepdim=True)).clamp(0,1)
 
-def disagreement_weight(distance: torch.Tensor, tau: float = .1) -> torch.Tensor:
-    if tau <= 0:
-        raise ValueError('tau must be positive')
-    return distance.clamp(0,1) / (distance.clamp(0,1) + tau)
-
 class VGGDisagreement(nn.Module):
-    def __init__(self, features: nn.Module, tau: float = .1):
+    def __init__(self, features: nn.Module):
         super().__init__()
-        if tau <= 0:raise ValueError('tau must be positive')
-        self.features=features.requires_grad_(False).eval();self.tau=tau
+        self.features=features.requires_grad_(False).eval()
         self.register_buffer('mean',torch.tensor([.485,.456,.406])[None,:,None,None])
         self.register_buffer('std',torch.tensor([.229,.224,.225])[None,:,None,None])
         self.eval()
@@ -29,13 +23,13 @@ class VGGDisagreement(nn.Module):
         return super().train(False)
 
     @classmethod
-    def from_checkpoint(cls,path: str | Path,device: torch.device,tau: float=.1):
+    def from_checkpoint(cls,path: str | Path,device: torch.device):
         from torchvision.models.vgg import make_layers
         # VGG16 through relu3_3 (inclusive), no unused classifier allocation.
         features=make_layers([64,64,'M',128,128,'M',256,256,256])
         state=torch.load(path,map_location='cpu',weights_only=True)
         features.load_state_dict(state,strict=True)
-        return cls(features,tau).to(device)
+        return cls(features).to(device)
 
     @torch.inference_mode()
     def distance(self,fidelity:torch.Tensor,generative:torch.Tensor):
@@ -45,13 +39,6 @@ class VGGDisagreement(nn.Module):
         b=self.features((generative.float()-self.mean)/self.std)
         return F.interpolate(normalized_disagreement(a,b),size=fidelity.shape[-2:],mode='bilinear',align_corners=False)
 
-    @torch.inference_mode()
-    def forward(self,fidelity:torch.Tensor,generative:torch.Tensor):
-        # Historical soft variant retained for reproducibility only.
-        distance=self.distance(fidelity,generative)
-        weight=disagreement_weight(distance,self.tau)
-        fused=fidelity*(1-weight)+generative*weight
-        return fused,{'distance':distance,'tecogan_weight':weight}
 
 
 @torch.inference_mode()

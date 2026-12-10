@@ -1,6 +1,5 @@
 # Final experimental evidence
 
-Part 1/2: use six report methods. Original CSVs retain supplemental rows for provenance; the current TecoGAN rows are in part2_tecogan_reds4_raw_v2/ and vimeo_tecogan_raw_v2/, superseding historical TecoGAN rows.
-REDS4 main baseline uses 400 targets; Vimeo uses all 7,824 center GT targets. Extra REDS validation is 30 fixed clips x 7 frames = 210 targets, not all 3,000 validation frames.
-Part 3 four-method results use their separate FP32 experiments: 28 REDS4 targets and 210 additional targets, same frozen masks. FID is newly computed on all corresponding float outputs with crop4, never decoded MP4 or representative-only PNG.
-Reports discuss LPIPS/temporal-distance improvement together with lower PSNR/SSIM and worse FID. No calibrated uncertainty or independent disagreement benefit is established.
+Only final-method rows are retained. Corrected TecoGAN measurements are in part2_tecogan_reds4_raw_v2/ and vimeo_tecogan_raw_v2/. The base reds4_full/ and vimeo_full/ directories contain the other five methods; discarded expert/fusion rows and superseded TecoGAN rows are excluded.
+
+REDS4 main benchmark uses400 targets; Vimeo uses7824 center targets. Extra REDS validation is30 fixed seven-frame clips,210 targets. Part3 is a separate FP32 four-system experiment on28/210 targets; FID is reconstructed from the same experts and frozen masks. See the report for scope and limitations.

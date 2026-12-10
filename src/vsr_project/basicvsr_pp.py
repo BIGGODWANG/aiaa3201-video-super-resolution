@@ -9,8 +9,8 @@ from torch import nn
 from torch.nn import functional as F
 from torchvision.ops import deform_conv2d
 
-from .basicvsr import SPyNet, PixelShufflePack, ResidualBlocksWithInputConv, flow_warp
-from .basicvsr import _extract_generator_state, infer_basicvsr
+from .backbone import SPyNet, PixelShufflePack, ResidualBlocksWithInputConv, flow_warp
+from .backbone import _extract_generator_state, infer_recurrent
 
 
 class SecondOrderDeformableAlignment(nn.Module):
@@ -113,4 +113,4 @@ def load_basicvsr_pp(checkpoint: str | Path, device: torch.device):
 
 
 def infer_basicvsr_pp(model, frames: np.ndarray, device, chunk_frames=14, overlap=3, use_amp=False):
-    return infer_basicvsr(model, frames, device, chunk_frames=chunk_frames, overlap=overlap, use_amp=use_amp)
+    return infer_recurrent(model, frames, device, chunk_frames=chunk_frames, overlap=overlap, use_amp=use_amp)

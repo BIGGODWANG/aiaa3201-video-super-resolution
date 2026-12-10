@@ -10,7 +10,7 @@ from torch import nn
 from torch.nn import functional as F
 from torchvision.ops import deform_conv2d
 
-from .basicvsr import PixelShufflePack, ResidualBlockNoBN
+from .backbone import PixelShufflePack, ResidualBlockNoBN
 
 
 class ConvAct(nn.Module):

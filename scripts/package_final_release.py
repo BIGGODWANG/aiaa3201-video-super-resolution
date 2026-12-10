@@ -12,7 +12,7 @@ def write_zip(name,files,description):
     receipt=OUT/(name+'.verified.json')
     if dest.exists() and receipt.exists():
         saved=json.loads(receipt.read_text())
-        if saved['manifest_sha256']==fingerprint and saved['sha256']==sha(dest):
+        if saved.get('manifest_sha256')==fingerprint and saved['sha256']==sha(dest):
             print(name,'reusing CRC-verified identical archive',flush=True)
             return {k:saved[k] for k in ['files','bytes','sha256','crc_checked']}
     with zipfile.ZipFile(dest,'w',zipfile.ZIP_DEFLATED,compresslevel=3) as z:

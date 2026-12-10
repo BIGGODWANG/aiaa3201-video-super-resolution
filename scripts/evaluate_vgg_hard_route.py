@@ -51,7 +51,7 @@ def draw(scene,gt,pp,teco,hard,semantic,d,raw_mask,mask,rows):
 def main():
     torch.set_num_threads(4);cv2.setNumThreads(2);OUT.mkdir(exist_ok=True)
     if (OUT/'protocol.json').exists():raise FileExistsError('Preserve prior results')
-    protocol={'complete':False,'scenes':['000','011','015','020'],'frames':[14,20],'targets':28,'pairs':24,'threshold':.1,'tie':'PP','selection':'D>0.1 -> TecoGAN; otherwise PP; torch.where exact RGB copy, no output averaging','semantic_variant':'same raw selector AND texture probability>0.5 AND NOT protected text/face/person; no continuous eligible weighting','semantic_input':'PP output only, no GT','semantic_models':'existing SegFormer B0, PPOCRv3 DB text, YuNet face detector, existing thresholds and dilation','source':'VGG16 ImageNet relu3_3 normalized channel feature distance; bilinear HR distance before binary threshold','precision':'FP32 for both experts and VGG','weights_sha256':{k:sha(v) for k,v in CK.items()},'methods':METHODS,'standard_input_only':True,'training':False,'previous_version':'results/vgg_disagreement_v1','scope':'single factor soft-to-hard comparison on same inputs; semantic restriction is an explicitly separate variant','GT_role':'evaluation only','limits':'Disagreement is not calibrated uncertainty. Detected protection does not prove detector recall. No temporal smoothing; hard switches may add seams or flicker.'}
+    protocol={'complete':False,'scenes':['000','011','015','020'],'frames':[14,20],'targets':28,'pairs':24,'threshold':.1,'tie':'PP','selection':'D>0.1 -> TecoGAN; otherwise PP; torch.where exact RGB copy, no output averaging','semantic_variant':'same raw selector AND texture probability>0.5 AND NOT protected text/face/person; no continuous eligible weighting','semantic_input':'PP output only, no GT','semantic_models':'existing SegFormer B0, PPOCRv3 DB text, YuNet face detector, existing thresholds and dilation','source':'VGG16 ImageNet relu3_3 normalized channel feature distance; bilinear HR distance before binary threshold','precision':'FP32 for both experts and VGG','weights_sha256':{k:sha(v) for k,v in CK.items()},'methods':METHODS,'standard_input_only':True,'training':False,'scope':'fixed hard selection and separately reported semantic restriction','GT_role':'evaluation only','limits':'Disagreement is not calibrated uncertainty. Detected protection does not prove detector recall. No temporal smoothing; hard switches may add seams or flicker.'}
     dump(OUT/'protocol.json',protocol)
     device=torch.device('cuda');ppmodel=load_basicvsr_pp(CK['basicvsr_pp'],device).requires_grad_(False);tecomodel=load_tecogan(CK['tecogan'],device).requires_grad_(False)
     router=VGGDisagreement.from_checkpoint(CK['vgg'],device);regions=SemanticRegions(device);evaluator=LPIPSEvaluator(device);rows=[];stats=[];checks=[]
@@ -70,8 +70,7 @@ def main():
             raw.append(h[0].permute(1,2,0).cpu().numpy());constrained.append(hs[0].permute(1,2,0).cpu().numpy())
             distances.append(d[0,0].cpu().numpy());raw_masks.append(m[0,0].cpu().numpy());masks.append(ms[0,0].cpu().numpy());protected.append(sem['protected']>0);eligible.append(sem['eligible']>0)
         raw,constrained,d,rm,mask,prot,elig=map(np.stack,[raw,constrained,distances,raw_masks,masks,protected,eligible])
-        previous=np.load(Path('results/vgg_disagreement_v1')/scene/'maps.npz')['distance']
-        delta=float(abs(d-previous).max());assert delta<1e-4
+        assert np.isfinite(d).all() and np.array_equal(rm,d>.1)
         dest=OUT/scene;dest.mkdir(exist_ok=True);np.savez_compressed(dest/'maps.npz',uncertainty=d,raw_tecogan_selector=rm,semantic_tecogan_selector=mask,protected=prot,eligible=elig)
         methods={'basicvsr_pp':pp,'tecogan':teco,'vgg_hard':raw,'vgg_hard_semantic':constrained}
         for name,pred in methods.items():
@@ -83,7 +82,7 @@ def main():
             color=cv2.applyColorMap(np.uint8(np.clip(d[i],0,1)*255+.5),cv2.COLORMAP_VIRIDIS)
             cv2.imwrite(str(dest/f'uncertainty_{frame:08d}.png'),color);cv2.imwrite(str(dest/f'selector_{frame:08d}.png'),mask[i].astype(np.uint8)*255)
         assert np.array_equal(constrained[prot],pp[prot])
-        stats.append({'scene':scene,'raw_TecoGAN_fraction':float(rm.mean()),'semantic_TecoGAN_fraction':float(mask.mean()),'protected_fraction':float(prot.mean()),'eligible_fraction':float(elig.mean()),'max_difference_from_v1_distance':delta,'protected_max_abs_error':0.,'all_pixels_exact_expert_copies':True})
+        stats.append({'scene':scene,'raw_TecoGAN_fraction':float(rm.mean()),'semantic_TecoGAN_fraction':float(mask.mean()),'protected_fraction':float(prot.mean()),'eligible_fraction':float(elig.mean()),'protected_max_abs_error':0.,'all_pixels_exact_expert_copies':True})
         with (OUT/'metrics.csv').open('w',newline='',encoding='utf-8') as f:
             writer=csv.DictWriter(f,fieldnames=list(rows[0]));writer.writeheader();writer.writerows(rows)
         draw(scene,gt,pp,teco,raw,constrained,d,rm,mask,[r for r in rows if r['scene']==scene]);print(scene,'complete',flush=True)
@@ -93,5 +92,5 @@ def main():
             cap.release();assert n==7;checks.append({'file':str(p),'frames':n})
     keys=['psnr','ssim','lpips','tlpips_error'];aggregate={m:{k:float(np.mean([r[k] for r in rows if r['method']==m])) for k in keys} for m in METHODS}
     assert len(rows)==16 and all(np.isfinite(r[k]) for r in rows for k in keys)
-    dump(OUT/'summary.json',{'aggregate_28_frames':aggregate,'selection_statistics':stats});dump(OUT/'verification.json',{'exact_expert_copy_all_pixels':True,'all_protected_pixels_equal_PP':True,'distance_reproduces_v1':True,'videos':checks});protocol['complete']=True;dump(OUT/'protocol.json',protocol);print(json.dumps(aggregate,indent=2),flush=True)
+    dump(OUT/'summary.json',{'aggregate_28_frames':aggregate,'selection_statistics':stats});dump(OUT/'verification.json',{'exact_expert_copy_all_pixels':True,'all_protected_pixels_equal_PP':True,'distance_and_threshold_verified':True,'videos':checks});protocol['complete']=True;dump(OUT/'protocol.json',protocol);print(json.dumps(aggregate,indent=2),flush=True)
 if __name__=='__main__':main()
