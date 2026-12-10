@@ -1,0 +1,329 @@
+{
+  "complete": true,
+  "clips": 7824,
+  "methods": [
+    "bicubic",
+    "lanczos",
+    "temporal_aligned",
+    "compact_edsr",
+    "edvr",
+    "tecogan"
+  ],
+  "videos": 46944,
+  "frames_per_video": 7,
+  "decoded_frames": 328608,
+  "size": [
+    448,
+    256
+  ],
+  "fps": 24,
+  "fps_note": "playback assumption, not source metadata",
+  "neural_precision": "unchanged defaults; compact EDSR FP32, EDVR/TecoGAN AMP",
+  "edvr_batch_size": 2,
+  "TecoGAN": "raw recurrent feedback and five-frame symmetric warm-up",
+  "training": false,
+  "metrics_recomputed": false,
+  "full_decode_on_atomic_export": true,
+  "all_final_files_sha256_rechecked": true,
+  "wild_completed_missing_videos": [
+    {
+      "scene": "selfie",
+      "method": "lanczos",
+      "frames": 310
+    },
+    {
+      "scene": "selfie",
+      "method": "temporal_aligned",
+      "frames": 310
+    },
+    {
+      "scene": "selfie",
+      "method": "compact_edsr",
+      "frames": 310
+    },
+    {
+      "scene": "keyboard",
+      "method": "lanczos",
+      "frames": 363
+    },
+    {
+      "scene": "keyboard",
+      "method": "temporal_aligned",
+      "frames": 363
+    },
+    {
+      "scene": "keyboard",
+      "method": "compact_edsr",
+      "frames": 363
+    },
+    {
+      "scene": "plant",
+      "method": "lanczos",
+      "frames": 325
+    },
+    {
+      "scene": "plant",
+      "method": "temporal_aligned",
+      "frames": 325
+    },
+    {
+      "scene": "plant",
+      "method": "compact_edsr",
+      "frames": 325
+    }
+  ],
+  "reds4_and_wild_full_decode_this_run": [
+    {
+      "file": "results\\reds4_full\\sequences\\000\\bicubic\\bicubic.mp4",
+      "decoded_frames": 100,
+      "fps": 24.0,
+      "sha256": "27f6ea9571744d265c618c5afe9c541927f15d0ff374381bfc8b0bb3da578220"
+    },
+    {
+      "file": "results\\reds4_full\\sequences\\000\\lanczos\\lanczos.mp4",
+      "decoded_frames": 100,
+      "fps": 24.0,
+      "sha256": "0298e47518c94036a06f11129fd52ae8baff88821c19c7cde7e1a7ca8483f337"
+    },
+    {
+      "file": "results\\reds4_full\\sequences\\000\\temporal_aligned\\temporal_aligned.mp4",
+      "decoded_frames": 100,
+      "fps": 24.0,
+      "sha256": "959dfe4efaeb6ae26fcc05e7f35f01a323a210005c1d691652d8143046e6d811"
+    },
+    {
+      "file": "results\\reds4_full\\sequences\\000\\compact_edsr\\compact_edsr.mp4",
+      "decoded_frames": 100,
+      "fps": 24.0,
+      "sha256": "28adac1d73990c91b27ff3f0ef4ac5dd839ef355eee9842986848c6321ce762a"
+    },
+    {
+      "file": "results\\reds4_full\\sequences\\000\\edvr\\edvr.mp4",
+      "decoded_frames": 100,
+      "fps": 24.0,
+      "sha256": "0e852d3aac4a27014af6df2f954a8edc45b088d9e38ca01445e8e538fbe92e82"
+    },
+    {
+      "file": "results\\part2_tecogan_reds4_raw_v2\\sequences\\000\\tecogan\\tecogan.mp4",
+      "decoded_frames": 100,
+      "fps": 24.0,
+      "sha256": "37296f7c7d0e193edb2ae8b1391df8e4392b3d4543c5336b584ce2022b918e81"
+    },
+    {
+      "file": "results\\reds4_full\\sequences\\011\\bicubic\\bicubic.mp4",
+      "decoded_frames": 100,
+      "fps": 24.0,
+      "sha256": "0dc54ac7a9e67324936c3fda984d0195f894db7b4b607d5a5374a7b93df10284"
+    },
+    {
+      "file": "results\\reds4_full\\sequences\\011\\lanczos\\lanczos.mp4",
+      "decoded_frames": 100,
+      "fps": 24.0,
+      "sha256": "dbf55b60cdb15b02e0e8b0fe87d5c8a85d111d31b129d05b09ae5ba4bc7d7147"
+    },
+    {
+      "file": "results\\reds4_full\\sequences\\011\\temporal_aligned\\temporal_aligned.mp4",
+      "decoded_frames": 100,
+      "fps": 24.0,
+      "sha256": "9d3e91fbdd8e39fa32b7fca887cc7749c27d6151a8c39a5c66a8c6b03b0ce0e0"
+    },
+    {
+      "file": "results\\reds4_full\\sequences\\011\\compact_edsr\\compact_edsr.mp4",
+      "decoded_frames": 100,
+      "fps": 24.0,
+      "sha256": "bfe31fc2a7e621a3cacdd3b11ce9c1ff551c1e7ae4bf4b00edfbb5e5c2923380"
+    },
+    {
+      "file": "results\\reds4_full\\sequences\\011\\edvr\\edvr.mp4",
+      "decoded_frames": 100,
+      "fps": 24.0,
+      "sha256": "c3b80fd74cb4e059360d2f180cba35fe643cf5f70afa8cf44aa28419ee320848"
+    },
+    {
+      "file": "results\\part2_tecogan_reds4_raw_v2\\sequences\\011\\tecogan\\tecogan.mp4",
+      "decoded_frames": 100,
+      "fps": 24.0,
+      "sha256": "c4f6e52612bc9fcf732eebec6ae18ea9f1f8be73750f5f6f44df1f193c200238"
+    },
+    {
+      "file": "results\\reds4_full\\sequences\\015\\bicubic\\bicubic.mp4",
+      "decoded_frames": 100,
+      "fps": 24.0,
+      "sha256": "a1cc852ba000e4fd5ffd9836b6fababc9d6f8ee7fed12f0d748e36005baea349"
+    },
+    {
+      "file": "results\\reds4_full\\sequences\\015\\lanczos\\lanczos.mp4",
+      "decoded_frames": 100,
+      "fps": 24.0,
+      "sha256": "6d184dec0604c03a5d28c616151cfc4b408d9e3d5d435c992b76f388b5633fbd"
+    },
+    {
+      "file": "results\\reds4_full\\sequences\\015\\temporal_aligned\\temporal_aligned.mp4",
+      "decoded_frames": 100,
+      "fps": 24.0,
+      "sha256": "49fb2c097e01ac6fb74ca94575cb31a8aaca67a6abf27921d6fdb7c53901348d"
+    },
+    {
+      "file": "results\\reds4_full\\sequences\\015\\compact_edsr\\compact_edsr.mp4",
+      "decoded_frames": 100,
+      "fps": 24.0,
+      "sha256": "874d8a82d0b090467321c4801fd43bb35c595dcfd47311905d74ec0d791c4c15"
+    },
+    {
+      "file": "results\\reds4_full\\sequences\\015\\edvr\\edvr.mp4",
+      "decoded_frames": 100,
+      "fps": 24.0,
+      "sha256": "927eedcdb1ff6a47b672c3af184410e08134b591a06da7d3576c5f2c5b484989"
+    },
+    {
+      "file": "results\\part2_tecogan_reds4_raw_v2\\sequences\\015\\tecogan\\tecogan.mp4",
+      "decoded_frames": 100,
+      "fps": 24.0,
+      "sha256": "39d28eaa752316d8dc8af6f67f574951c703060ed44084b14420e5b54f53e03d"
+    },
+    {
+      "file": "results\\reds4_full\\sequences\\020\\bicubic\\bicubic.mp4",
+      "decoded_frames": 100,
+      "fps": 24.0,
+      "sha256": "0c94e25d7aa11ed9a23007ac9ca9c2f22ab977db938fec5a434eb045918d1be4"
+    },
+    {
+      "file": "results\\reds4_full\\sequences\\020\\lanczos\\lanczos.mp4",
+      "decoded_frames": 100,
+      "fps": 24.0,
+      "sha256": "6484bb06e767fb09364e09fe5aeb0c4b61ee536bd4c37ca17b6dc8bf03af9faa"
+    },
+    {
+      "file": "results\\reds4_full\\sequences\\020\\temporal_aligned\\temporal_aligned.mp4",
+      "decoded_frames": 100,
+      "fps": 24.0,
+      "sha256": "7e925a9b1893ab9730fb3b66f488de47c72d6cf50bc342d201f0fb9c04c5bede"
+    },
+    {
+      "file": "results\\reds4_full\\sequences\\020\\compact_edsr\\compact_edsr.mp4",
+      "decoded_frames": 100,
+      "fps": 24.0,
+      "sha256": "e06d333a3106801eddee53af0fb8a28418a64baad4d172ded19f6373acfb1020"
+    },
+    {
+      "file": "results\\reds4_full\\sequences\\020\\edvr\\edvr.mp4",
+      "decoded_frames": 100,
+      "fps": 24.0,
+      "sha256": "3003da5a643937628f836a231be5a1870bf0e7d95561ba30f3ac1429dbff4b76"
+    },
+    {
+      "file": "results\\part2_tecogan_reds4_raw_v2\\sequences\\020\\tecogan\\tecogan.mp4",
+      "decoded_frames": 100,
+      "fps": 24.0,
+      "sha256": "9568684dffae24a662241e1b9ffad4e8220b0e7876b45e221b9e189880a79108"
+    },
+    {
+      "file": "results\\wild_refresh\\selfie\\bicubic.mp4",
+      "decoded_frames": 310,
+      "fps": 30.0,
+      "sha256": "71d498c32e9fdd1bbbbee17fadbbd78fdbef43354fdcca0c0e698f3ae895785b"
+    },
+    {
+      "file": "results\\mandatory_videos_complete\\wild\\selfie\\lanczos.mp4",
+      "decoded_frames": 310,
+      "fps": 30.0,
+      "sha256": "fdd53718d5ae756f6f4f3f185d9dda70860adf620067797f6cde36ec95784143"
+    },
+    {
+      "file": "results\\mandatory_videos_complete\\wild\\selfie\\temporal_aligned.mp4",
+      "decoded_frames": 310,
+      "fps": 30.0,
+      "sha256": "b42149d516d49ae9afc848bb089002b86a51e2c5e761484f0eaf3335044ba96a"
+    },
+    {
+      "file": "results\\mandatory_videos_complete\\wild\\selfie\\compact_edsr.mp4",
+      "decoded_frames": 310,
+      "fps": 30.0,
+      "sha256": "81f68b0390221e7b66f1b362b878f5d30e27f5906dd2f965995155a629e233f4"
+    },
+    {
+      "file": "results\\part2_standard_v2\\wild\\selfie\\edvr.mp4",
+      "decoded_frames": 310,
+      "fps": 30.0,
+      "sha256": "c18a8a04d91792b45bf4fd685ac7494fbc28c9544993515a3acb833f7931a845"
+    },
+    {
+      "file": "results\\part2_standard_v2\\wild\\selfie\\tecogan.mp4",
+      "decoded_frames": 310,
+      "fps": 30.0,
+      "sha256": "266d29eea77c0f4bbbaa9aceca6906b708255f412c6ce1adf775b6f5de69e8b5"
+    },
+    {
+      "file": "results\\wild_refresh\\keyboard\\bicubic.mp4",
+      "decoded_frames": 363,
+      "fps": 30.0,
+      "sha256": "510908d2649872e4c92a84668513b9e5ace7d93d10e827d41f0e3eea6d807210"
+    },
+    {
+      "file": "results\\mandatory_videos_complete\\wild\\keyboard\\lanczos.mp4",
+      "decoded_frames": 363,
+      "fps": 30.0,
+      "sha256": "6e6ee86a7879ef90975822df4f10c1f75d6c0213197bca79c7037b9d64ccdeb4"
+    },
+    {
+      "file": "results\\mandatory_videos_complete\\wild\\keyboard\\temporal_aligned.mp4",
+      "decoded_frames": 363,
+      "fps": 30.0,
+      "sha256": "d6c09ad5db2402681558f49e32d6908d063f4a567463cac69c7bb5a8c47a0b72"
+    },
+    {
+      "file": "results\\mandatory_videos_complete\\wild\\keyboard\\compact_edsr.mp4",
+      "decoded_frames": 363,
+      "fps": 30.0,
+      "sha256": "217252ad211139953eb23ce296359af90b0064e4ebc0e7a3e70b1cd6ef2caedc"
+    },
+    {
+      "file": "results\\part2_standard_v2\\wild\\keyboard\\edvr.mp4",
+      "decoded_frames": 363,
+      "fps": 30.0,
+      "sha256": "ad3aa8a9c75694c388d30fa64b5091bd4a17b0f341c7186cd41167e0cff8affc"
+    },
+    {
+      "file": "results\\part2_standard_v2\\wild\\keyboard\\tecogan.mp4",
+      "decoded_frames": 363,
+      "fps": 30.0,
+      "sha256": "7d55d44311efe603bf860036504a0152d723746db02ad49f2972e8cbbd4ae6aa"
+    },
+    {
+      "file": "results\\wild_refresh\\plant\\bicubic.mp4",
+      "decoded_frames": 325,
+      "fps": 30.0,
+      "sha256": "04d5e6eac58fa79b6ecaf81b632778d8156bb944f1d0cfd06d6299b03d1e8366"
+    },
+    {
+      "file": "results\\mandatory_videos_complete\\wild\\plant\\lanczos.mp4",
+      "decoded_frames": 325,
+      "fps": 30.0,
+      "sha256": "a28cd477086bef4500dfbc406b5bb31c0b6e17ec77a9fe1c227292b1076bcfca"
+    },
+    {
+      "file": "results\\mandatory_videos_complete\\wild\\plant\\temporal_aligned.mp4",
+      "decoded_frames": 325,
+      "fps": 30.0,
+      "sha256": "145cd89ceb9a83017c3f7141ba418da23c79f026d85398aa2914cb928d609080"
+    },
+    {
+      "file": "results\\mandatory_videos_complete\\wild\\plant\\compact_edsr.mp4",
+      "decoded_frames": 325,
+      "fps": 30.0,
+      "sha256": "006ceeaf315b3180d2e9968f71c7c75a9deafc1b5be0b267e70919e91ba7b467"
+    },
+    {
+      "file": "results\\part2_standard_v2\\wild\\plant\\edvr.mp4",
+      "decoded_frames": 325,
+      "fps": 30.0,
+      "sha256": "c32b3d054094185d333e707c8e47e8344bd43cf4e32820db02359fac72fe489d"
+    },
+    {
+      "file": "results\\part2_standard_v2\\wild\\plant\\tecogan.mp4",
+      "decoded_frames": 325,
+      "fps": 30.0,
+      "sha256": "4d36f85eeb0203cbccec08216b01c07d10c3d657b89fc7ab0e862d48dbf0c3cf"
+    }
+  ]
+}

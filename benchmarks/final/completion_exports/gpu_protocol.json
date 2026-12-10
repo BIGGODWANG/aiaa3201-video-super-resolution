@@ -1,0 +1,28 @@
+{
+  "complete": true,
+  "clips": 7824,
+  "methods": [
+    "bicubic",
+    "lanczos",
+    "temporal_aligned",
+    "compact_edsr",
+    "edvr",
+    "tecogan"
+  ],
+  "videos": 46944,
+  "frames_per_video": 7,
+  "decoded_frames": 328608,
+  "size": [
+    448,
+    256
+  ],
+  "fps": 24,
+  "fps_note": "playback assumption, not source metadata",
+  "neural_precision": "unchanged defaults; compact EDSR FP32, EDVR/TecoGAN AMP",
+  "edvr_batch_size": 2,
+  "TecoGAN": "raw recurrent feedback and five-frame symmetric warm-up",
+  "training": false,
+  "metrics_recomputed": false,
+  "full_decode_on_atomic_export": true,
+  "all_final_files_sha256_rechecked": true
+}

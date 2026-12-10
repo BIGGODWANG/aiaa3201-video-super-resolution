@@ -1,0 +1,16 @@
+{
+  "complete": true,
+  "mode": "cpu",
+  "clips": 7824,
+  "frames_per_video": 7,
+  "size": [
+    448,
+    256
+  ],
+  "fps": 24,
+  "fps_note": "playback assumption, not source metadata",
+  "precision": "same existing default AMP inference for neural models",
+  "TecoGAN": "raw recurrent feedback, five-frame symmetric warm-up",
+  "purpose": "complete video exports only; historical paired metrics unchanged",
+  "full_decode_on_export": true
+}

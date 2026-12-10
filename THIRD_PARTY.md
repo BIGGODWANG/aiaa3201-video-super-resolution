@@ -79,3 +79,13 @@ absolute error. TecoGAN is distributed under the Apache License 2.0.
 TecoGAN paper: Mengyu Chu et al., "Learning Temporal Coherence via
 Self-Supervision for GAN-based Video Generation," ACM TOG 39(4), 2020.
 
+
+## Final frozen semantic and disagreement models
+
+BasicVSR++ and EDVR architecture adaptations retain the OpenMMLab/BasicSR attribution above. Final BasicVSR++ weights are the official REDS4 model; acquisition and fixed SHA are in scripts/download_part3_assets.py.
+
+- VGG16 ImageNet1K V1 weights: PyTorch torchvision VGG16_Weights.IMAGENET1K_V1. The frozen relu3_3 feature subset is extracted without training; the original source URL and raw SHA are saved in checkpoints/vgg_disagreement/provenance.json.
+- SegFormer-B0 ADE20K weights: nvidia/segformer-b0-finetuned-ade-512-512, obtained from the original model repository. Cite Xie et al., SegFormer, NeurIPS 2021. Model config/weights SHA and URLs are in scripts/download_part3_assets.py.
+- PP-OCRv3 DB scene text detector and YuNet face detector: OpenCV Zoo original model assets, with fixed SHA and source URLs in scripts/download_part3_assets.py. Notices are retained in licenses/PP-OCR_APACHE-2.0.txt and licenses/YuNet_MIT.txt.
+
+Downloaded pretrained weights and raw third-party datasets are not repackaged in the release. The reproducibility attachment includes the project's own trained compact EDSR checkpoint and generated dense uncertainty/Boolean maps.

@@ -8,6 +8,13 @@ def sha(p):
     with p.open('rb') as f:return hashlib.file_digest(f,'sha256').hexdigest()
 def write_zip(name,files,description):
     dest=OUT/name; manifest={n:{'bytes':p.stat().st_size,'sha256':sha(p)} for n,p in files.items()}
+    fingerprint=hashlib.sha256(json.dumps(manifest,sort_keys=True).encode()).hexdigest()
+    receipt=OUT/(name+'.verified.json')
+    if dest.exists() and receipt.exists():
+        saved=json.loads(receipt.read_text())
+        if saved['manifest_sha256']==fingerprint and saved['sha256']==sha(dest):
+            print(name,'reusing CRC-verified identical archive',flush=True)
+            return {k:saved[k] for k in ['files','bytes','sha256','crc_checked']}
     with zipfile.ZipFile(dest,'w',zipfile.ZIP_DEFLATED,compresslevel=3) as z:
         for n,p in sorted(files.items()):z.write(p,n)
         z.writestr('MANIFEST.json',json.dumps(manifest,indent=2))
@@ -15,7 +22,9 @@ def write_zip(name,files,description):
     with zipfile.ZipFile(dest) as z:assert z.testzip() is None
     assert dest.stat().st_size<2_000_000_000,(name,'split this asset before upload')
     print(name,round(dest.stat().st_size/2**20,2),'MiB',flush=True)
-    return {'files':len(files),'bytes':dest.stat().st_size,'sha256':sha(dest),'crc_checked':True}
+    result={'files':len(files),'bytes':dest.stat().st_size,'sha256':sha(dest),'crc_checked':True}
+    receipt.write_text(json.dumps({**result,'manifest_sha256':fingerprint}))
+    return result
 def main():
     OUT.mkdir(parents=True,exist_ok=True);assets={};inventory=[]
     root=ROOT/'results/mandatory_videos_complete/vimeo'
@@ -76,9 +85,13 @@ def main():
     verification={'local_materials_complete':True,'mandatory_vimeo_videos':7824*6,'mandatory_reds4_videos':24,'mandatory_wild_videos':18,'part3_fid':{},'assets':assets,'public_release_verified':False,'Canvas':'user submits report only; other material on GitHub'}
     for folder in ['vgg_hard_route_v2','vgg_hard_reds_val_v2']:
         d=json.loads((ROOT/'results/part3_fid_complete'/(folder+'.json')).read_text());assert d['complete'];verification['part3_fid'][folder]={'targets':d['targets'],'fid':d['fid']}
+    receipt=OUT/'report_sources.zip.verified.json'
+    if receipt.exists():
+        saved=json.loads(receipt.read_text());verification['assets']['report_sources.zip']={k:saved[k] for k in ['files','bytes','sha256','crc_checked']}
     (OUT/'release_verification.json').write_text(json.dumps(verification,indent=2),encoding='utf-8')
+    shutil.copy2(ROOT/'report/final/Report_EN.pdf',OUT/'Report_EN.pdf')
     with (OUT/'SHA256SUMS.txt').open('w',encoding='utf-8') as f:
         for p in sorted(OUT.iterdir()):
-            if p.is_file() and p.name!='SHA256SUMS.txt':f.write(sha(p)+'  '+p.name+'\n')
+            if p.is_file() and p.name!='SHA256SUMS.txt' and not p.name.endswith('.verified.json'):f.write(sha(p)+'  '+p.name+'\n')
     print('ALL RELEASE ASSETS VERIFIED',flush=True)
 if __name__=='__main__':main()

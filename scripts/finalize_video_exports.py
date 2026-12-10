@@ -2,6 +2,7 @@
 from pathlib import Path
 import csv,hashlib,json
 import cv2
+from concurrent.futures import ThreadPoolExecutor
 ROOT=Path(__file__).resolve().parents[1]
 def sha(p):
     with p.open('rb') as f:return hashlib.file_digest(f,'sha256').hexdigest()
@@ -28,6 +29,27 @@ def main():
         for method in ['lanczos','temporal_aligned','compact_edsr']:
             d=json.loads((base/'wild'/scene/(method+'.json')).read_text());assert d['complete'] and d['full_decode'];wild.append({'scene':scene,'method':method,'frames':d['frames']})
     protocol['wild_completed_missing_videos']=wild
+    jobs=[]
+    for scene in ['000','011','015','020']:
+        for method in protocol['methods']:
+            origin=ROOT/('results/part2_tecogan_reds4_raw_v2' if method=='tecogan' else 'results/reds4_full')
+            jobs.append((origin/'sequences'/scene/method/(method+'.mp4'),100,24))
+    for scene in ['selfie','keyboard','plant']:
+        meta=json.loads((ROOT/'results/wild_refresh'/scene/'manifest.json').read_text())
+        for method in protocol['methods']:
+            origin=ROOT/('results/wild_refresh' if method=='bicubic' else 'results/part2_standard_v2/wild' if method in {'edvr','tecogan'} else 'results/mandatory_videos_complete/wild')
+            jobs.append((origin/scene/(method+'.mp4'),meta['frames'],meta['fps']))
+    def check(job):
+        p,frames,fps=job;cap=cv2.VideoCapture(str(p));n=0
+        while True:
+            ok,image=cap.read()
+            if not ok:break
+            assert image.shape[:2]==(720,1280);n+=1
+        actual_fps=cap.get(cv2.CAP_PROP_FPS);cap.release()
+        assert n==frames and abs(actual_fps-fps)<.05,(p,n,actual_fps)
+        return {'file':str(p.relative_to(ROOT)),'decoded_frames':n,'fps':actual_fps,'sha256':sha(p)}
+    with ThreadPoolExecutor(max_workers=4) as pool:protocol['reds4_and_wild_full_decode_this_run']=list(pool.map(check,jobs))
+    assert len(protocol['reds4_and_wild_full_decode_this_run'])==42
     (base/'verification.json').write_text(json.dumps(protocol,indent=2))
     print('All 46,944 Vimeo videos verified, plus nine missing full-length Wild baselines.',flush=True)
 if __name__=='__main__':main()
