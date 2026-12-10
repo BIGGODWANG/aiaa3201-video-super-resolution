@@ -1,0 +1,284 @@
+{
+  "steps": 30,
+  "figures": [
+    {
+      "number": 1,
+      "source": "D:\\dddownloaddd\\CV\\project\\results\\part3_complete\\oracle_development\\psnr_complementarity.png",
+      "file": "figures/01_oracle_development_psnr_complementarity.png",
+      "sha256": "973db3bdbf5df3a40f570e2e924f266ae7f2c92c68a418eefc639502e37a4099"
+    },
+    {
+      "number": 2,
+      "source": "D:\\dddownloaddd\\CV\\project\\results\\part3_complete\\gate_audit_heldout56\\selection_and_error_budget.png",
+      "file": "figures/02_gate_audit_heldout56_selection_and_error_budget.png",
+      "sha256": "dba173355bfc7f334b283da0238fcc67380c19f7925da22aa8f69e3da9f9afe8"
+    },
+    {
+      "number": 3,
+      "source": "D:\\dddownloaddd\\CV\\project\\results\\part3_complete\\gate_audit_heldout56\\selection_comparison\\clean_comparison_zh.png",
+      "file": "figures/03_selection_comparison_clean_comparison_zh.png",
+      "sha256": "5bed26a1a7cc6f9294da4afd9273f7c42d83f6f2057e6e895ca88ffa0fe4f3e2"
+    },
+    {
+      "number": 4,
+      "source": "D:\\dddownloaddd\\CV\\project\\results\\part3_complete\\gate_audit_heldout56\\selection_comparison\\stress_comparison_zh.png",
+      "file": "figures/04_selection_comparison_stress_comparison_zh.png",
+      "sha256": "cfb0588d197189b7bc1f2ebdab5a17a84235a2aed12578564a743ad2842291a6"
+    },
+    {
+      "number": 5,
+      "source": "D:\\dddownloaddd\\CV\\project\\results\\part3_complete\\gate_audit_heldout56\\local_metric_maps\\clean_metrics_zh.png",
+      "file": "figures/05_local_metric_maps_clean_metrics_zh.png",
+      "sha256": "b734eac42c7e1a89b2cb23dfc6fff0282feb5f48677775451ea73fa1d613063e"
+    },
+    {
+      "number": 6,
+      "source": "D:\\dddownloaddd\\CV\\project\\results\\part3_complete\\gate_audit_heldout56\\local_metric_maps\\stress_metrics_zh.png",
+      "file": "figures/06_local_metric_maps_stress_metrics_zh.png",
+      "sha256": "2ecadb5570fc696865ad23b04c84ffc6b675b584377444f88c5e74a4b4cc1dbe"
+    },
+    {
+      "number": 7,
+      "source": "D:\\dddownloaddd\\CV\\project\\results\\part3_complete\\gate_audit_heldout56\\perceptual_weight_oracles\\clean_weights_zh.png",
+      "file": "figures/07_perceptual_weight_oracles_clean_weights_zh.png",
+      "sha256": "3e39d17925d35052227991aa9360bc5b1cc38261c460ad0005d0cb4c089ef9d9"
+    },
+    {
+      "number": 8,
+      "source": "D:\\dddownloaddd\\CV\\project\\results\\part3_complete\\gate_audit_heldout56\\perceptual_weight_oracles\\stress_weights_zh.png",
+      "file": "figures/08_perceptual_weight_oracles_stress_weights_zh.png",
+      "sha256": "379a28f960763872e95bbd3eff79c2eb404d5623d4952411fe32ba915cf84ec2"
+    },
+    {
+      "number": 9,
+      "source": "D:\\dddownloaddd\\CV\\project\\results\\perceptual_router_clip_v2\\selection_audit\\container_0_clean.png",
+      "file": "figures/09_selection_audit_container_0_clean.png",
+      "sha256": "0fd291325510fbc571bb4e94c86b1e507a9f1158a79ac78498e341a8e1aed944"
+    },
+    {
+      "number": 10,
+      "source": "D:\\dddownloaddd\\CV\\project\\results\\perceptual_router_clip_v2\\selection_audit\\city_0_clean.png",
+      "file": "figures/10_selection_audit_city_0_clean.png",
+      "sha256": "b68ddf250c016b0fbed0d1545888ead400e58250c6f130de454c6872d79f482b"
+    },
+    {
+      "number": 11,
+      "source": "D:\\dddownloaddd\\CV\\project\\results\\independent_routers_v1\\unseen_evaluation\\bus_clean_weights_zh.png",
+      "file": "figures/11_unseen_evaluation_bus_clean_weights_zh.png",
+      "sha256": "a3bb69bd6a26c3e3661b481aff01cf4e2ca0217f9fcab8454294c161bb90d84c"
+    },
+    {
+      "number": 12,
+      "source": "D:\\dddownloaddd\\CV\\project\\results\\independent_routers_v1\\six_way_report\\all_clean_table.png",
+      "file": "figures/12_six_way_report_all_clean_table.png",
+      "sha256": "01e68df6bf5fc3078438b153aab2d31af4c847d37a582e874bb2c890f5dc3931"
+    },
+    {
+      "number": 13,
+      "source": "D:\\dddownloaddd\\CV\\project\\results\\independent_routers_v1\\six_way_report\\all_stress_table.png",
+      "file": "figures/13_six_way_report_all_stress_table.png",
+      "sha256": "0053a87253530b7b4c9f6f1470f4dce4d83cee4170489396058c6612faea3eeb"
+    },
+    {
+      "number": 14,
+      "source": "D:\\dddownloaddd\\CV\\project\\results\\independent_routers_v1\\six_way_report\\weights\\akiyo_0_clean.png",
+      "file": "figures/14_weights_akiyo_0_clean.png",
+      "sha256": "4816f37aa24bc9b239c5ac3879e5ba00033cf7507e2120f5a42c6fd924aae835"
+    },
+    {
+      "number": 15,
+      "source": "D:\\dddownloaddd\\CV\\project\\results\\independent_routers_v1\\six_way_report\\weights\\bus_0_clean.png",
+      "file": "figures/15_weights_bus_0_clean.png",
+      "sha256": "039f486b900b0f134f66ee80f216be8bd5043ca9d40344cb1a9ee36e6d566066"
+    },
+    {
+      "number": 16,
+      "source": "D:\\dddownloaddd\\CV\\project\\results\\independent_routers_v1\\reds4_six_way56\\all_clean_bars.png",
+      "file": "figures/16_reds4_six_way56_all_clean_bars.png",
+      "sha256": "aeeb92151300ff14c43350655371936164b0fc032d5b9b928423c6b75963b057"
+    },
+    {
+      "number": 17,
+      "source": "D:\\dddownloaddd\\CV\\project\\results\\independent_routers_v1\\reds4_six_way56\\all_stress_bars.png",
+      "file": "figures/17_reds4_six_way56_all_stress_bars.png",
+      "sha256": "6c1ec58482071eae660b2bf7c2c7f0ff136092e2ff0ca068073a850bc2df7277"
+    },
+    {
+      "number": 18,
+      "source": "D:\\dddownloaddd\\CV\\project\\results\\independent_routers_v1\\reds4_six_way56\\weights\\000_14_clean.png",
+      "file": "figures/18_weights_000_14_clean.png",
+      "sha256": "2977d99a03a3ed9958321c9e8c06a2e88e55a0ed91dd4e0a89ae67690c837a91"
+    },
+    {
+      "number": 19,
+      "source": "D:\\dddownloaddd\\CV\\project\\results\\independent_routers_v1\\reds4_six_way56\\per_video_views\\bars\\000_clean.png",
+      "file": "figures/19_bars_000_clean.png",
+      "sha256": "b2257383560b50be54a7ce6edf5bde30311045dd2ea96d690bbd4d819866a793"
+    },
+    {
+      "number": 20,
+      "source": "D:\\dddownloaddd\\CV\\project\\results\\independent_routers_v1\\reds4_six_way56\\per_video_views\\weights\\000_clean.png",
+      "file": "figures/20_weights_000_clean.png",
+      "sha256": "9756650ac0bb353123768c22c6ea77455d3b261c8a51cb677ab88092f7a29d3f"
+    },
+    {
+      "number": 21,
+      "source": "D:\\dddownloaddd\\CV\\project\\results\\independent_routers_v1\\reds4_six_way56\\per_video_views\\bars\\011_clean.png",
+      "file": "figures/21_bars_011_clean.png",
+      "sha256": "07494ca9377ae38b83ba082dc84eb84ce8c68a66af59383a8fca9021dc984024"
+    },
+    {
+      "number": 22,
+      "source": "D:\\dddownloaddd\\CV\\project\\results\\independent_routers_v1\\reds4_six_way56\\per_video_views\\weights\\011_clean.png",
+      "file": "figures/22_weights_011_clean.png",
+      "sha256": "12d69b4bd2abb485a51e5f410f4704d93591053f06d9dea69b49da8ecab6502f"
+    },
+    {
+      "number": 23,
+      "source": "D:\\dddownloaddd\\CV\\project\\results\\independent_routers_v1\\reds4_six_way56\\per_video_views\\bars\\015_clean.png",
+      "file": "figures/23_bars_015_clean.png",
+      "sha256": "a27303241dbb49dfe1202ef90090483254e5546664b3c849f94e1da513e70ace"
+    },
+    {
+      "number": 24,
+      "source": "D:\\dddownloaddd\\CV\\project\\results\\independent_routers_v1\\reds4_six_way56\\per_video_views\\weights\\015_clean.png",
+      "file": "figures/24_weights_015_clean.png",
+      "sha256": "d857c8b1387fbe4f808d571cec58f3d5beba14ce57bc6c30dad54277d673e733"
+    },
+    {
+      "number": 25,
+      "source": "D:\\dddownloaddd\\CV\\project\\results\\independent_routers_v1\\reds4_six_way56\\per_video_views\\bars\\020_clean.png",
+      "file": "figures/25_bars_020_clean.png",
+      "sha256": "d7f03cf66db653c1dae95ff90ebbb40797ac3bd850ae71dbb646edd59a24edd7"
+    },
+    {
+      "number": 26,
+      "source": "D:\\dddownloaddd\\CV\\project\\results\\independent_routers_v1\\reds4_six_way56\\per_video_views\\weights\\020_clean.png",
+      "file": "figures/26_weights_020_clean.png",
+      "sha256": "1f34a04ab80d77e2b393006f644b19e4caa34def757c571e9ed5d4fc28a34bfc"
+    },
+    {
+      "number": 27,
+      "source": "D:\\dddownloaddd\\CV\\project\\results\\independent_routers_v1\\reds4_six_way56\\per_video_views\\combined\\000_clean_combined.png",
+      "file": "figures/27_combined_000_clean_combined.png",
+      "sha256": "7abea7c77aa9317716898c5a310bd2446b0868ad591e19a5fed41730bdc08a21"
+    },
+    {
+      "number": 28,
+      "source": "D:\\dddownloaddd\\CV\\project\\results\\independent_routers_v1\\reds4_six_way56\\per_video_views\\combined\\011_clean_combined.png",
+      "file": "figures/28_combined_011_clean_combined.png",
+      "sha256": "0dbce0bff9ca3fd1d330986c3307d51f0517ec9c53642a56ea858d358e9c3c41"
+    },
+    {
+      "number": 29,
+      "source": "D:\\dddownloaddd\\CV\\project\\results\\independent_routers_v1\\reds4_six_way56\\per_video_views\\combined\\015_clean_combined.png",
+      "file": "figures/29_combined_015_clean_combined.png",
+      "sha256": "4e13fe24b5b27898699cd09bbd22e794722e3a513e104312637ef26412d1bb61"
+    },
+    {
+      "number": 30,
+      "source": "D:\\dddownloaddd\\CV\\project\\results\\independent_routers_v1\\reds4_six_way56\\per_video_views\\combined\\020_clean_combined.png",
+      "file": "figures/30_combined_020_clean_combined.png",
+      "sha256": "40da044cb7d8f623ff8864c6385c5c17d5eb98ea7d8ccd9fdf15ac3d5e06f136"
+    },
+    {
+      "number": 31,
+      "source": "D:\\dddownloaddd\\CV\\project\\results\\dense_reds_v1\\training_samples\\001_crop0_targets.png",
+      "file": "figures/31_training_samples_001_crop0_targets.png",
+      "sha256": "372b0aaae880db529d38af7de3233dd99c0779510904b87fa36f38f46181b93f"
+    },
+    {
+      "number": 32,
+      "source": "D:\\dddownloaddd\\CV\\project\\results\\dense_reds_v1\\training_samples\\009_crop0_targets.png",
+      "file": "figures/32_training_samples_009_crop0_targets.png",
+      "sha256": "8f1839370b8a7108c4807cb3fbe1f3f4bc3687f869f1691b8cddd7fd525aa251"
+    },
+    {
+      "number": 33,
+      "source": "D:\\dddownloaddd\\CV\\project\\results\\direct_weight_reds_v1\\reds4_check28\\000_combined.png",
+      "file": "figures/33_reds4_check28_000_combined.png",
+      "sha256": "b5a1e60f94ac59b1ddf804443c2ac22151c673d4fea90167fc579e3b2a30ad01"
+    },
+    {
+      "number": 34,
+      "source": "D:\\dddownloaddd\\CV\\project\\results\\direct_weight_reds_v1\\reds4_check28\\011_combined.png",
+      "file": "figures/34_reds4_check28_011_combined.png",
+      "sha256": "136fc88fdca5c50b04963a796d1736ab530923bd3ec5e200f638f533e3c76743"
+    },
+    {
+      "number": 35,
+      "source": "D:\\dddownloaddd\\CV\\project\\results\\direct_weight_reds_v1\\reds4_check28\\015_combined.png",
+      "file": "figures/35_reds4_check28_015_combined.png",
+      "sha256": "24ec78ef5a0cd9ed2af06b870389a1fa3d2a7feb6d8657e0549a355dbc41a567"
+    },
+    {
+      "number": 36,
+      "source": "D:\\dddownloaddd\\CV\\project\\results\\direct_weight_reds_v1\\reds4_check28\\020_combined.png",
+      "file": "figures/36_reds4_check28_020_combined.png",
+      "sha256": "b2c125a17082e59dfc10b53fbb352fc9d0538a94acbdaf4804ca14dfb7c81a47"
+    },
+    {
+      "number": 37,
+      "source": "D:\\dddownloaddd\\CV\\project\\results\\lpips_contrast_reds_v3\\reds4_check28\\000_lpips_before_after.png",
+      "file": "figures/37_reds4_check28_000_lpips_before_after.png",
+      "sha256": "911f7a4aa64d7bc6316029b209fabfab9a00907c89f9660bc26e741f81aa181a"
+    },
+    {
+      "number": 38,
+      "source": "D:\\dddownloaddd\\CV\\project\\results\\lpips_contrast_reds_v3\\reds4_check28\\000_combined.png",
+      "file": "figures/38_reds4_check28_000_combined.png",
+      "sha256": "e4a49c57e6a76616277d2f6f0c36126182907ed4b5a595e9f048e9781245fbf6"
+    },
+    {
+      "number": 39,
+      "source": "D:\\dddownloaddd\\CV\\project\\results\\lpips_contrast_reds_v3\\reds4_check28\\011_combined.png",
+      "file": "figures/39_reds4_check28_011_combined.png",
+      "sha256": "bde3a05d15820aac1b2747e05d9556b868e20369f3b585b6a32fe5446ffbcf9e"
+    },
+    {
+      "number": 40,
+      "source": "D:\\dddownloaddd\\CV\\project\\results\\lpips_contrast_reds_v3\\reds4_check28\\015_combined.png",
+      "file": "figures/40_reds4_check28_015_combined.png",
+      "sha256": "645a0ae27534adaccc96776adc28e6b3c4bddb3c7b0ac44e2ef2e97762958774"
+    },
+    {
+      "number": 41,
+      "source": "D:\\dddownloaddd\\CV\\project\\results\\lpips_contrast_reds_v3\\reds4_check28\\020_combined.png",
+      "file": "figures/41_reds4_check28_020_combined.png",
+      "sha256": "ff0d49356cad1155f85ea114cc74bbb23ddf05a00d0c191cf9d844716cf3816e"
+    },
+    {
+      "number": 42,
+      "source": "D:\\dddownloaddd\\CV\\project\\results\\lpips_high_reference_only\\reds4_check28\\000_review.png",
+      "file": "figures/42_reds4_check28_000_review.png",
+      "sha256": "0cf5ce4db570624fbc5b659b04a1cfda6e1ab80d7f9e68d3fc7c21fbb302e1b5"
+    },
+    {
+      "number": 43,
+      "source": "D:\\dddownloaddd\\CV\\project\\results\\lpips_high_reference_only\\reds4_check28\\011_review.png",
+      "file": "figures/43_reds4_check28_011_review.png",
+      "sha256": "1975082692c20eaa29e737a45ab18659cb26ed7301519d63ad921ec344945e91"
+    },
+    {
+      "number": 44,
+      "source": "D:\\dddownloaddd\\CV\\project\\results\\lpips_high_reference_only\\reds4_check28\\015_review.png",
+      "file": "figures/44_reds4_check28_015_review.png",
+      "sha256": "234e667b3319f4d5010b1a29719a85e4f5fdacd7de44ff528ac3c9ac4e2b7fc5"
+    },
+    {
+      "number": 45,
+      "source": "D:\\dddownloaddd\\CV\\project\\results\\lpips_high_reference_only\\reds4_check28\\020_review.png",
+      "file": "figures/45_reds4_check28_020_review.png",
+      "sha256": "42c3ee639a01afa4f774a4b22611550b257cf6327ef71b6378dbf5a73be4b04c"
+    }
+  ],
+  "missing_temporary_screenshots": {
+    "C:/Users/c1770/AppData/Local/Temp/codex-clipboard-7145b839-6812-4adf-b608-a8f301499369.png": "2026-12-09 16:29:23",
+    "C:/Users/c1770/AppData/Local/Temp/codex-clipboard-512ff7eb-39eb-4e4e-9c1c-4ac434fffe37.png": "2026-12-09 23:00:36"
+  },
+  "source_chats": [
+    "01a23f82-1cfb-7f41-a1b4-517f781a9424",
+    "01a2592b-ece9-7861-a53d-6d8ad3215dcb"
+  ],
+  "scope": "Experiments and decisions only; report editing excluded"
+}

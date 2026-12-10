@@ -10,6 +10,8 @@ Repository: https://github.com/BIGGODWANG/aiaa3201-video-super-resolution
 
 The release splits all 46,944 mandatory Vimeo output videos into six method archives (7,824 clips each); it also contains all six-method REDS4/Wild videos, Part 3 evidence, dense masks, the compact model and report sources. SHA256SUMS.txt and coverage inventories accompany the downloads. The source repository stores the code and [final measurements](benchmarks/final/); large artifacts are Release attachments.
 
+[Work log in English and Chinese](docs/work_log/): 30 exploratory steps, results and decisions, with 45 original figures and downloadable Word copies. Historical experiments are documented separately from the final implementation.
+
 ![Hard-selection pipeline](assets/pipeline.png)
 
 [REDS4 evidence preview](assets/reds4_000_evidence.png) · [Additional REDS water scene](assets/reds_val_010_evidence.png)
